@@ -1,0 +1,1327 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-743380-5"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-743380-5');
+        </script>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="X-Csrf-Token" content="9978d1fb88763c240e677f57d8501721"/>
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=0.01"/>
+    <meta name="robots" content="noai">
+    <meta name="robots" content="noimageai">
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery-1.8.3.js"></script>
+    <script type="application/javascript">
+        window.locale = "en";
+        window.standaloneContest = false;
+        function adjustViewport() {
+            var screenWidthPx = Math.min($(window).width(), window.screen.width);
+            var siteWidthPx = 1100; // min width of site
+            var ratio = Math.min(screenWidthPx / siteWidthPx, 1.0);
+            var viewport = "width=device-width, initial-scale=" + ratio;
+            $('#viewport').attr('content', viewport);
+            var style = $('<style>html * { max-height: 1000000px; }</style>');
+            $('html > head').append(style);
+        }
+
+        if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {
+            adjustViewport();
+        }
+
+        /* Protection against trailing dot in domain. */
+        let hostLength = window.location.host.length;
+        if (hostLength > 1 && window.location.host[hostLength - 1] === '.') {
+            window.location = window.location.protocol + "//" + window.location.host.substring(0, hostLength - 1);
+        }
+    </script>
+
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="-1">
+    <meta http-equiv="profileName" content="n2">
+    <meta name="google-site-verification" content="OTd2dN5x4nS4OPknPI9JFg36fKxjqY0i1PSfFPv_J90"/>
+    <meta property="fb:admins" content="100001352546622" />
+    <meta property="og:image" content="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="1024" />
+        <meta property="og:image:alt" content="Codeforces" />
+    <link rel="image_src" href="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+    <meta property="og:title" content="Problems - Codeforces"/>
+    <meta property="og:description" content=""/>
+    
+    <meta property="og:site_name" content="Codeforces"/>
+    
+    
+    
+    
+    
+    
+    <meta name="utc_offset" content="+03:00"/>
+    <meta name="verify-reformal" content="f56f99fd7e087fb6ccb48ef2" />
+    <title>Problems - Codeforces</title>
+        <meta name="description" content="Codeforces. Programming competitions and contests, programming community" />
+        <meta name="keywords" content="programming algorithm contest competition informatics olympiads c++ java graphs vkcup" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/font-awesome.min.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/line-awesome.min.css" type="text/css" charset="utf-8" />
+
+        <link rel="preconnect" href="https://challenges.cloudflare.com">
+        <link rel="dns-prefetch" href="https://challenges.cloudflare.com">
+        <style type="text/css">@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+        <style type="text/css">@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+
+
+    <link rel="apple-touch-icon" sizes="57x57" href="//codeforces.com/codeforces.org/s/62777/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="//codeforces.com/codeforces.org/s/62777/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="//codeforces.com/codeforces.org/s/62777/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="//codeforces.com/codeforces.org/s/62777/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="//codeforces.com/codeforces.org/s/62777/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="//codeforces.com/codeforces.org/s/62777/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="//codeforces.com/codeforces.org/s/62777/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="//codeforces.com/codeforces.org/s/62777/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="//codeforces.com/codeforces.org/s/62777/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="//codeforces.com/codeforces.org/s/62777/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="//codeforces.com/codeforces.org/s/62777/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="//codeforces.com/codeforces.org/s/62777/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="//codeforces.com/codeforces.org/s/62777/favicon-16x16.png">
+    <link rel="manifest" href="https://codeforces.com/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="//codeforces.com/codeforces.org/s/62777/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--CombineResourcesFilter-->
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/prettify.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/clear.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/ttypography.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/problem-statement.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/second-level-menu.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/roundbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/datatable.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/table-form.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/topic.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.jgrowl.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/facebox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.wysiwyg.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.autocomplete.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/codeforces.datepick.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/colorbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.drafts.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/community.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/groups.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/sidebar-menu.css" type="text/css" charset="utf-8" />
+
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+    });
+    MathJax.Hub.Register.StartupHook("End", function () {
+        Codeforces.runMathJaxListeners();
+    });
+    </script>
+    <script type="text/javascript" async
+            src="https://codeforces.com/mathjax.codeforces.org/MathJax.js?config=TeX-AMS_HTML-full"
+    >
+    </script>
+    <!-- /MathJax -->
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/prettify/prettify.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/moment-with-locales.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/pushstream.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.easing.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.lavalamp.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.jgrowl.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.swipe.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.hotkeys.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/facebox.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.wysiwyg.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.colorpicker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.table.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.image.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.link.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.autocomplete.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.datepick.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ie6blocker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ba-bbq.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.drafts.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/clipboard.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/autosize.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/sjcl.js"></script>
+    <script type="text/javascript" src="https://codeforces.com/scripts/8671d519788e502f1c71b05be3fffff8/en/codeforces-options.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/codeforces.js?v=20261216"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/EventCatcher.js?v=20160131"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/preparedVerdictFormats-en.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/confetti.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/purify.min.js"></script>
+    <!--/CombineResourcesFilter-->
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/skins/markitup/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/style.css" type="text/css" charset="utf-8" />
+
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/jquery.markitup.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/set.js"></script>
+
+    <!--[if IE]>
+    <style>
+        #sidebar {
+            padding-left: 1em;
+            margin: 1em 1em 1em 0;
+        }
+    </style>
+    <![endif]-->
+
+
+
+
+</head>
+<body class=" "><span style='display:none;' class='csrf-token' data-csrf='9978d1fb88763c240e677f57d8501721'>&nbsp;</span>
+
+<!-- .notificationTextCleaner used in Codeforces.showAnnouncements() -->
+<div class="notificationTextCleaner" style="font-size: 0"></div>
+<div class="button-up" style="display: none; opacity: 0.7; width: 50px; height:100%; position: fixed; left: 0; top: 0; cursor: pointer; text-align: center; line-height: 35px; color: #d3dbe4; font-weight: bold; font-size: 3.0rem;"><i class="icon-circle-arrow-up"></i></div>
+<div class="verdictPrototypeDiv" style="display: none;"></div>
+
+<!-- Codeforces JavaScripts. -->
+<script type="text/javascript">
+    String.prototype.hashCode = function() {
+        var hash = 0, i, chr;
+        if (this.length === 0) return hash;
+        for (i = 0; i < this.length; i++) {
+            chr   = this.charCodeAt(i);
+            hash  = ((hash << 5) - hash) + chr;
+            hash |= 0; // Convert to 32bit integer
+        }
+        return hash;
+    };
+
+    var queryMobile = Codeforces.queryString.mobile;
+    if (queryMobile === "true" || queryMobile === "false") {
+        Codeforces.putToStorage("useMobile", queryMobile === "true");
+    } else {
+        var useMobile = Codeforces.getFromStorage("useMobile");
+        if (useMobile === true || useMobile === false) {
+            if (useMobile != false) {
+                Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", useMobile));
+            }
+        }
+    }
+</script>
+
+<script type="text/javascript">
+    if (window.parent.frames.length > 0) {
+        window.stop();
+    }
+</script>
+
+
+
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+    (function () {
+        jQuery.expr[':'].containsCI = function(elem, index, match) {
+            return !match || !match.length || match.length < 4 || !match[3] || (
+                    elem.textContent || elem.innerText || jQuery(elem).text() || ''
+            ).toLowerCase().indexOf(match[3].toLowerCase()) >= 0;
+        }
+    }(jQuery));
+
+    $.ajaxPrefilter(function(options, originalOptions, xhr) {
+        var csrf = Codeforces.getCsrfToken();
+
+        if (csrf) {
+            var data = originalOptions.data;
+            if (originalOptions.data !== undefined) {
+                if (Object.prototype.toString.call(originalOptions.data) === '[object String]') {
+                    data = $.deparam(originalOptions.data);
+                }
+            } else {
+                data = {};
+            }
+            options.data = $.param($.extend(data, { csrf_token: csrf }));
+        }
+    });
+
+    window.getCodeforcesServerTime = function(callback) {
+        $.post("/data/time", {}, callback, "json");
+    }
+
+    window.updateTypography = function () {
+        $("div.ttypography code").addClass("tt");
+        $("div.ttypography pre>code").addClass("prettyprint").removeClass("tt");
+        $("div.ttypography table").addClass("bordertable");
+        prettyPrint();
+    }
+
+    $.ajaxSetup({ scriptCharset: "utf-8" ,contentType: "application/x-www-form-urlencoded; charset=UTF-8", headers: {
+        'X-Csrf-Token': Codeforces.getCsrfToken()
+    }, beforeSend: function(jqXHR, settings) {
+        const url = new URL(settings.url, window.location.href);
+        const urlHref = url.href;
+        url.searchParams.set('rv', Math.random().toString(36).substr(2, 9)); // Generate a random value
+        settings.url = url.href;
+    }});
+
+    window.updateTypography();
+    Codeforces.signForms();
+    Codeforces.applyDatatableJs("Hold Ctrl+Alt and click to hide column. Also, you can drag&drop columns to reorder them.");
+
+    setTimeout(function() {
+        $(".second-level-menu-list").lavaLamp({
+            fx: "backout",
+            speed: 700
+        });
+    }, 100);
+
+
+    Codeforces.countdown();
+    $("a[rel='photobox']").colorbox();
+
+
+    function showAnnouncements(json) {
+        if (json.t === "a") {
+            setTimeout(function() {
+               Codeforces.showAnnouncements(json.d, "en");
+            }, Math.random() * 500);
+        }
+    }
+
+    function showEventCatcherUserMessage(json) {
+        if (json.t === "s") {
+            var points = json.d[5];
+            var passedTestCount = json.d[7];
+            var judgedTestCount = json.d[8];
+            var verdict = preparedVerdictFormats[json.d[12]];
+            var verdictPrototypeDiv = $(".verdictPrototypeDiv");
+            verdictPrototypeDiv.html(verdict);
+            if (judgedTestCount != null && judgedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-judged").text(judgedTestCount);
+            }
+            if (passedTestCount != null && passedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-passed").text(passedTestCount);
+            }
+            if (points != null && points != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-points").text(points);
+            }
+            Codeforces.showMessage(verdictPrototypeDiv.text());
+        }
+    }
+
+    $(".clickable-title").each(function() {
+        var title = $(this).attr("data-title");
+        if (title) {
+            var tmp = document.createElement("DIV");
+            tmp.innerHTML = title;
+            $(this).attr("title", tmp.textContent || tmp.innerText || "");
+        }
+    });
+
+    $(".clickable-title").click(function() {
+        const title = $(this).attr("data-title");
+        const clazz = $(this).attr("data-clazz");
+        const props = {};
+        if (typeof (clazz) !== 'undefined') {
+            props['clazz'] = clazz;
+        }
+        if (title) {
+            Codeforces.alert(title, null, null, props);
+        } else {
+            Codeforces.alert($(this).attr("title"), null, null, props);
+        }
+    }).css("position", "relative").css("bottom", "3px");
+
+        Codeforces.showDelayedMessage();
+
+    Codeforces.reformatTimes();
+
+    //Codeforces.initializePubSub();
+    if (window.codeforcesOptions.subscribeServerUrl) {
+        window.eventCatcher = new EventCatcher(
+            window.codeforcesOptions.subscribeServerUrl,
+            [
+                Codeforces.getGlobalChannel(),
+                Codeforces.getUserChannel(),
+                Codeforces.getUserShowMessageChannel(),
+                Codeforces.getContestChannel(),
+                Codeforces.getParticipantChannel(),
+                Codeforces.getTalkChannel()
+            ]
+        );
+
+        if (Codeforces.getParticipantChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getParticipantChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getContestChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getContestChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getGlobalChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getGlobalChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserShowMessageChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserShowMessageChannel(), function(json) {
+                showEventCatcherUserMessage(json);
+            });
+        }
+    }
+
+    Codeforces.setupContestTimes("/group/YgJmumGtHD/data/contests");
+    Codeforces.setupSpoilers();
+    Codeforces.setupTutorials("/data/problemTutorial");
+        });
+    </script>
+
+
+<div id="body">
+<div style="width: 950px; margin: 0 auto;" class="compact-problemset">
+    <div id="header" style="position: relative; margin: 0;">
+        <div style="float:left;">
+    <a href="https://codeforces.com/"><img height="65" style="height: 65px;" src="//codeforces.com/codeforces.org/s/62777/images/ny-codeforces-logo-with-telegram-555x130.png" alt="Codeforces" title="Codeforces"/></a>
+        </div>
+        <div class="lang">
+            <div style="text-align: right;">
+                <a href="?locale=en"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/gb.png" title="In English" alt="In English"/></a>
+                <a href="?locale=ru"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/ru.png" title="По-русски" alt="По-русски"/></a>
+            </div>
+        </div>
+        <br style="clear: both;"/>
+    </div>
+
+    <br style="clear: both;"/>
+
+    <div style="text-align: center; font-size: 1.8rem; margin-bottom: 0.5em;"
+         class="caption">II Maratona de Programacao Minas de Minas</div>
+    <div style="border-top: 1px solid #ccc; height: 1em;"></div>
+
+    <div class="problem-frames">
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+    <style>
+        #facebox .content:has(.diff-popup) {
+            width: 90vw;
+            max-width: 120rem !important;
+        }
+
+        .testCaseMarker {
+            position: absolute;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .diff-popup {
+            width: 90vw;
+            max-width: 120rem !important;
+            display: none;
+            overflow: auto;
+        }
+
+        .input-output-copier {
+            font-size: 1.2rem;
+            float: right;
+            color: #888 !important;
+            cursor: pointer;
+            border: 1px solid rgb(185, 185, 185);
+            padding: 3px;
+            margin: 1px;
+            line-height: 1.1rem;
+            text-transform: none;
+        }
+
+        .input-output-copier:hover {
+            background-color: #def;
+        }
+
+        .test-explanation textarea {
+            width: 100%;
+            height: 1.5em;
+        }
+
+        .pending-submission-message {
+            color: darkorange !important;
+        }
+    </style>
+    <script>
+        const OPENING_SPACE = String.fromCharCode(1001);
+        const CLOSING_SPACE = String.fromCharCode(1002);
+
+        const nodeToText = function (node, pre) {
+            let result = [];
+
+            if (node.tagName === "SCRIPT" || node.tagName === "math"
+                || (node.classList && node.classList.contains("text-hidden"))
+                || (node.classList && node.classList.contains("input-output-copier")))
+                return [];
+
+            if (node.tagName === "NOBR") {
+                result.push(OPENING_SPACE);
+            }
+
+            if (node.nodeType === Node.TEXT_NODE) {
+                let s = node.textContent;
+                if (!pre) {
+                    s = s.replace(/\s+/g, " ");
+                }
+                if (s.length > 0) {
+                    result.push(s);
+                }
+            }
+
+            if (pre && node.tagName === "BR") {
+                result.push("\n");
+            }
+
+            node.childNodes.forEach(function (child) {
+                result.push(nodeToText(child, node.tagName === "PRE").join(""));
+            });
+
+            if (node.tagName === "DIV"
+                || node.tagName === "P"
+                || node.tagName === "PRE"
+                || node.tagName === "UL"
+                || node.tagName === "LI"
+            ) {
+                result.push("\n");
+            }
+
+            if (node.tagName === "NOBR") {
+                result.push(CLOSING_SPACE);
+            }
+
+            return result;
+        }
+
+        const isSpecial = function (c) {
+            return c === ',' || c === '.' || c === ';' || c === ')' || c === ' ';
+        }
+
+        const convertStatementToText = function(statmentNode) {
+            const text = nodeToText(statmentNode, false).join("").replace(/ +/g, " ").replace(/\n\n+/g, "\n\n");
+            let result = [];
+            for (let i = 0; i < text.length; i++) {
+                const c = text.charAt(i);
+                if (c === OPENING_SPACE) {
+                    if (!((i > 0 && text.charAt(i - 1) === '(') || (result.length > 0 && result[result.length - 1] === ' '))) {
+                        result.push('+');
+                    }
+                } else if (c === CLOSING_SPACE) {
+                    if (!(i + 1 < text.length && isSpecial(text.charAt(i + 1)))) {
+                        result.push('-');
+                    }
+                } else {
+                    result.push(c);
+                }
+            }
+            return result.join("").split("\n").map(value => value.trim()).join("\n");
+        };
+    </script>
+    <div class="diff-popup">
+    </div>
+
+<div class="problemindexholder" problemindex="A" data-uuid="ps_2bdac7b2dc9b995120eb8cb966629c1c5ed9e744">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">A. Bem me quer</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/523e13bc75e659c1faa1a85c2ef976423381b831.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>A brincadeira &quot;bem me quer, mal me quer&quot; envolve retirar as pétalas de uma flor, atribuindo a cada uma um dizer alternado: &quot;bem me quer $$$\to$$$ mal me quer $$$\to$$$ bem me quer $$$\to \ldots$$$&quot;. O dizer da última pétala retirada será o seu destino!</p><p>Para manipular a sorte, Talita Ribeiro pegou várias flores com diferentes números de pétalas. Ela realiza a brincadeira na primeira flor. Caso a contagem termine em &quot;mal me quer&quot;, ela descarta a flor atual e recomeça a brincadeira na flor seguinte (iniciando a contagem novamente com &quot;bem me quer&quot;). Ela repete esse processo até que consiga que a última pétala de uma das flores acabe em &quot;bem me quer&quot; ou até que acabem as flores.</p><p>Crie um código para determinar se Talita consegue seu tão sonhado &quot;bem me quer&quot; ou se ela fica frustrada com seu destino amoroso.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada é composta por um inteiro $$$N$$$ ($$$1 \leq N \leq 1000$$$), o número de flores.</p><p>A segunda linha contém $$$N$$$ inteiros $$$p_1, \ldots, p_N$$$ ($$$1 \leq p_i \leq 1000$$$), representando o número de pétalas em cada uma das $$$N$$$ flores, na ordem em que Talita as utiliza.</p></div><div class="output-specification"><div class="section-title">Output</div><p>A saída deve conter a string &quot;Bem me quer&quot; se Talita conseguiu manipular a brincadeira para obter esse resultado, ou &quot;Mal me quer&quot; caso ela acabe frustrada.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="4
+4 2 3 1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div><div class="test-example-line test-example-line-even test-example-line-0">4 2 3 1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Bem me quer
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3
+4 2 6
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3</div><div class="test-example-line test-example-line-even test-example-line-0">4 2 6</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Mal me quer
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="1
+1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1</div><div class="test-example-line test-example-line-even test-example-line-0">1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Bem me quer
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>A contagem segue da seguinte forma: </p><ul><li> Flor 1 (quatro pétalas): bem me quer $$$\to$$$ mal me quer $$$\to$$$ bem me quer $$$\to$$$ mal me quer $$$\ldots$$$</li><li> Flor 2 (duas pétalas): $$$\to$$$ bem me quer $$$\to$$$ mal me quer $$$\ldots$$$</li><li> Flor 3 (três pétalas): $$$\to$$$ bem me quer $$$\to$$$ mal me quer $$$\to$$$ bem me quer $$$\ldots$$$</li><li> Flor 4 (uma pétala): $$$\to$$$ mal me quer </li></ul><p>Se Joana encerrar a brincadeira logo após terminar as pétalas da terceira flor ela tem sucesso e obtém seu resultado esperado.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+            window.changedTests = new Set();
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+        String.prototype.replaceAll = function (search, replace) {
+            return this.split(search).join(replace);
+        };
+
+        $(".sample-test .title").each(function () {
+            const preId = ("id" + Math.random()).replaceAll(".", "0");
+            const cpyId = ("id" + Math.random()).replaceAll(".", "0");
+
+            $(this).parent().find("pre").attr("id", preId);
+            const $copy = $("<div title='Copy' data-clipboard-target='#" + preId + "' id='" + cpyId + "' class='input-output-copier'>Copy</div>");
+            $(this).append($copy);
+
+            const clipboard = new Clipboard('#' + cpyId, {
+                text: function (trigger) {
+                    const pre = document.querySelector('#' + preId);
+                    if (isInteractionLog && pre.hasAttribute("data-content")) {
+                        return pre.getAttribute("data-content");
+                    }
+                    const lines = pre.querySelectorAll(".test-example-line");
+                    return Codeforces.filterClipboardText(pre.innerText, lines.length);
+                }
+            });
+
+            const isInput = $(this).parent().hasClass("input");
+            const isInteractionLog = $(this).parent().hasClass("interaction-log");
+
+            clipboard.on('success', function (e) {
+                if (isInput) {
+                    Codeforces.showMessage("The example input has been copied into the clipboard");
+                } else if (isInteractionLog) {
+                    Codeforces.showMessage("Copied to clipboard");
+                } else {
+                    Codeforces.showMessage("The example output has been copied into the clipboard");
+                }
+                e.clearSelection();
+            });
+        });
+
+        $(".test-form-item input").change(function () {
+            addPendingSubmissionMessage($($(this).closest("form")), "You changed the answer, do not forget to submit it if you want to save the changes");
+            const index = $(this).closest(".problemindexholder").attr("problemindex");
+            let test = "";
+            $(this).closest("form input").each(function () {
+                const test_ = $(this).attr("name");
+                if (test_ && test_.substring(0, 4) === "test") {
+                    test = test_;
+                }
+            });
+            if (index.length > 0 && test.length > 0) {
+                const indexTest = index + "::" + test;
+                window.changedTests.add(indexTest);
+            }
+        });
+
+        $(window).on('beforeunload', function () {
+            if (window.changedTests.size > 0) {
+                return 'Dialog text here';
+            }
+        });
+
+        autosize($('.test-explanation textarea'));
+
+        function showTestCaseMarker($input, tp, clazz, end) {
+            let top = 1E20;
+            let left = 1E20;
+            let problem = $input.closest(".problemindexholder");
+            $input.find("." + clazz).css("background-color", "#FFFDE7").each(function() {
+                top = Math.min(top, $(this).offset().top);
+                left = Math.min(left, $(this).offset().left);
+            });
+            let testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            if (testCaseMarker.length === 0) {
+                const html = "<div class=\"testCaseMarker testCaseMarker_" + tp + "_" + end + " notice\"></div>";
+                problem.append($(html));
+                testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            }
+            if (testCaseMarker) {
+                testCaseMarker.show()
+                    .offset({top, left: left - 20})
+                    .text(end);
+            }
+        }
+
+        $(".test-example-line").hover(function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        showTestCaseMarker($(this).closest(".sample-test").find(".input"), "input", clazz, end);
+                        showTestCaseMarker($(this).closest(".sample-test").find(".output"), "output", clazz, end);
+                    }
+                }
+            });
+        }, function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        $("." + clazz).css("background-color", "");
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_input_" + end).hide();
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_output_" + end).hide();
+                    }
+                }
+            });
+        });
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="B" data-uuid="ps_8ccfa437456c45152b40e3676876ea5b841c8048">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">B. Cartaz</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/764aef69003b7024e5896c34b4c4c18475b0e08a.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>Grace Hopper vai construir um cartaz onde as palavras serão compostas por letras recortadas de jornais. Foram compradas muitas cópias de $$$N$$$ jornais diferentes. No $$$i$$$-ésimo jornal aparecem as letras pertencentes a $$$S_i$$$ (um subconjunto das $$$26$$$ letras minúsculas do alfabeto).</p><p>O cartaz será composto de $$$M$$$ palavras, mas com uma restrição importante: em cada palavra, não é permitido que duas letras consecutivas venham do mesmo jornal. Note que temos cópias suficientes de cada jornal para usar quantas letras forem necessárias.</p><p>Para cada uma das $$$M$$$ palavras, diga se é possível ou não construí-la satisfazendo a restrição acima.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada contém dois inteiros $$$N$$$ e $$$M$$$ ($$$1 \leq N \leq 10^{4}$$$, $$$1 \leq M \leq 10^{4}$$$), o número de jornais e o número de palavras, respectivamente.</p><p>Cada uma das $$$N$$$ linhas seguintes contém uma string $$$S_i (|S_i| \leq 26)$$$ composta de letras minúsculas distintas, representando o conjunto de letras presentes no $$$i$$$-ésimo jornal.</p><p>Cada uma das $$$M$$$ linhas seguintes contém uma string $$$W_j$$$ composta de letras minúsculas, representando a $$$j$$$-ésima palavra do cartaz.</p><p>É garantido que a soma dos comprimentos de todas as strings $$$W_j$$$ não excede $$$5 \times 10^{5}$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Para cada uma das $$$M$$$ palavras, imprima &quot;S&quot; se é possível construí-la ou &quot;N&quot; caso contrário.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="2 3
+ac
+bc
+acb
+cab
+cac
+">
+<div class="test-example-line test-example-line-even test-example-line-0">2 3</div><div class="test-example-line test-example-line-even test-example-line-0">ac</div><div class="test-example-line test-example-line-even test-example-line-0">bc</div><div class="test-example-line test-example-line-even test-example-line-0">acb</div><div class="test-example-line test-example-line-even test-example-line-0">cab</div><div class="test-example-line test-example-line-even test-example-line-0">cac</div></pre></div><div class="output"><div class="title">Output</div><pre>
+N
+S
+S
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 3
+ab
+bc
+ad
+aba
+abba
+aaadaad
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 3</div><div class="test-example-line test-example-line-even test-example-line-0">ab</div><div class="test-example-line test-example-line-even test-example-line-0">bc</div><div class="test-example-line test-example-line-even test-example-line-0">ad</div><div class="test-example-line test-example-line-even test-example-line-0">aba</div><div class="test-example-line test-example-line-even test-example-line-0">abba</div><div class="test-example-line test-example-line-even test-example-line-0">aaadaad</div></pre></div><div class="output"><div class="title">Output</div><pre>
+S
+S
+N
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 3
+anotrm
+dat
+mrtona
+mmm
+mmmm
+maratona
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 3</div><div class="test-example-line test-example-line-even test-example-line-0">anotrm</div><div class="test-example-line test-example-line-even test-example-line-0">dat</div><div class="test-example-line test-example-line-even test-example-line-0">mrtona</div><div class="test-example-line test-example-line-even test-example-line-0">mmm</div><div class="test-example-line test-example-line-even test-example-line-0">mmmm</div><div class="test-example-line test-example-line-even test-example-line-0">maratona</div></pre></div><div class="output"><div class="title">Output</div><pre>
+S
+S
+S
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>No primeiro exemplo, o jornal $$$1$$$ possui as letras <span class="tex-font-style-tt">a</span> e <span class="tex-font-style-tt">c</span>, e o jornal $$$2$$$ possui as letras <span class="tex-font-style-tt">b</span> e <span class="tex-font-style-tt">c</span>.</p><ul><li><span class="tex-font-style-bf">acb</span>: A letra <span class="tex-font-style-tt">a</span> só aparece no jornal $$$1$$$. Assim, <span class="tex-font-style-tt">c</span> deve vir do jornal $$$2$$$ e, como <span class="tex-font-style-tt">b</span> também só aparece no jornal $$$2$$$, não é possível formar a palavra <span class="tex-font-style-tt">acb</span> sem repetir jornais consecutivos. </li><li><span class="tex-font-style-bf">cab</span>: Podemos usar <span class="tex-font-style-tt">c</span> do jornal $$$2$$$, <span class="tex-font-style-tt">a</span> do jornal $$$1$$$ e <span class="tex-font-style-tt">b</span> do jornal $$$2$$$. Os jornais consecutivos são $$$(2, 1)$$$ e $$$(1, 2)$$$, todos diferentes. </li><li><span class="tex-font-style-bf">cac</span>: Podemos usar <span class="tex-font-style-tt">c</span> do jornal $$$2$$$, <span class="tex-font-style-tt">a</span> do jornal $$$1$$$ e <span class="tex-font-style-tt">c</span> do jornal $$$2$$$. Os jornais consecutivos são $$$(2, 1)$$$ e $$$(1, 2)$$$, todos diferentes. </li></ul></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="C" data-uuid="ps_aaf2ee5e31dd07f535221bbfacad26cef7494399">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">C. Sopa de Cebola</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/a234a4f929d2d36a6db131b097a109e1e497dca6.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>A excelente cozinheira Giovanna Kobus está preparando a sua famosa Sopa de Cebola para o banquete de encerramento da Maratona de Programação. Para garantir que o cozimento seja perfeitamente uniforme, ela utiliza cebolas magicamente esféricas!</p><p>Cada cebola é composta por $$$C$$$ camadas perfeitamente concêntricas (uma casca esférica dentro da outra, do exterior até o miolo). Para fatiá-las, Giovanna faz cortes meridianos precisos (cortes em plano que cruzam do polo norte ao polo sul da cebola, semelhantes à divisão dos gomos de uma tangerina), dividindo a cebola inteira em exatamente $$$M$$$ fatias.</p><p>Como as $$$C$$$ camadas da cebola são independentes e não ficam grudadas umas nas outras, ao cortar a cebola em $$$M$$$ fatias meridianas, os pedaços de cada camada se separam naturalmente. Sabendo a quantidade de camadas $$$C$$$ da cebola e o número de fatias meridianas $$$M$$$ geradas, escreva um programa para determinar o número total de pedaços soltos de cebola que Giovanna terá ao final do processo.</p><center><img class="tex-graphics" src="https://espresso.codeforces.com/2924739ac819494639dc289a38c1aec5dd7897ec.png" style="max-width: 100.0%;max-height: 100.0%;" width="529px" />   {<span class="tex-font-size-small">Da direita para a esquerda: 1 - Cebola inteira com duas camadas e 4 cortes meridianos. 2 - Cebola com um pedaço da camada mais exterior removida. 3 - Os 8 pedaços da cebola. </span>}</center></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada consiste em uma única linha contendo dois inteiros $$$C$$$ e $$$M$$$ ($$$1 \leq C \leq 1000$$$, $$$1 \leq M \leq 1000$$$), representando respectivamente o número de camadas concêntricas da cebola e o número de fatias meridianas em que ela foi dividida.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro indicando a quantidade total de pedaços individuais de cebola resultantes após os cortes.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="2 4
+">
+<div class="test-example-line test-example-line-even test-example-line-0">2 4</div></pre></div><div class="output"><div class="title">Output</div><pre>
+8
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="D" data-uuid="ps_79c750488f26b1478edfc7741cc51d6a0edd88cd">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">D. Dardos</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/ddc430b1b11bffc553596ddca2c64343831dfa7a.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>O jogo de dardos foi criado por volta do Século XIV e, para inovar, Lenhadoras de Segtree, um grupo de brilhantes garotas, decidiu modificar o alvo tradicional. Agora, o alvo é composto por $$$N$$$ círculos perfeitamente aninhados: o primeiro círculo é o maior e engloba todos os demais, o segundo está inteiramente contido no interior do primeiro e engloba todos os subsequentes, e assim sucessivamente, sem que haja interseções entre suas bordas. Cada círculo é definido pelas coordenadas de seu centro $$$(x_c, y_c)$$$ e por seu raio $$$r$$$, sendo que os círculos menores e mais internos concedem pontuações maiores.</p><p>Dada a descrição de $$$N$$$ círculos ordenados de forma que cada círculo subsequente está totalmente contido no anterior e uma sequência de $$$J$$$ jogadas, onde cada jogada é representada por um ponto $$$(x, y)$$$ no plano cartesiano, imprima para cada jogada o número do círculo mais interno que o dardo atingiu (atingir a borda de um círculo ainda conta como atingir o círculo). Caso o dardo caia fora de todos os círculos, imprima $$$0$$$.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada contém dois inteiros $$$N$$$ e $$$J$$$ ($$$1 \leq N, J \leq 10^{5}$$$), representando a quantidade de círculos e o número de jogadas realizadas.</p><p>As $$$N$$$ linhas seguintes contêm três inteiros cada: $$$x_c$$$, $$$y_c$$$ e $$$r$$$ ($$$-10^{9} \leq x_c, y_c \leq 10^{9}$$$, $$$1 \leq r \leq 10^{9}$$$), indicando as coordenadas do centro e o raio de cada círculo. Os circulos estão ordenados como descrito no enunciado: $$$i$$$-ésimo círculo contém o $$$i+1$$$-ésimo.</p><p>As $$$J$$$ linhas seguintes contêm dois inteiros $$$x$$$ e $$$y$$$ ($$$-10^{9} \leq x, y \leq 10^{9}$$$), representando as coordenadas de cada jogada efetuada.</p></div><div class="output-specification"><div class="section-title">Output</div><p>A saída deve conter $$$J$$$ linhas, cada uma contendo o índice do menor círculo que contém a respectiva jogada (ou $$$0$$$ caso o dardo esteja posicionado fora de todos os círculos).</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="5 5
+0 0 5
+0 0 4
+0 0 3
+0 0 2
+0 0 1
+0 0
+0 1
+1 2
+-3 4
+4 5
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5 5</div><div class="test-example-line test-example-line-even test-example-line-0">0 0 5</div><div class="test-example-line test-example-line-even test-example-line-0">0 0 4</div><div class="test-example-line test-example-line-even test-example-line-0">0 0 3</div><div class="test-example-line test-example-line-even test-example-line-0">0 0 2</div><div class="test-example-line test-example-line-even test-example-line-0">0 0 1</div><div class="test-example-line test-example-line-even test-example-line-0">0 0</div><div class="test-example-line test-example-line-even test-example-line-0">0 1</div><div class="test-example-line test-example-line-even test-example-line-0">1 2</div><div class="test-example-line test-example-line-even test-example-line-0">-3 4</div><div class="test-example-line test-example-line-even test-example-line-0">4 5</div></pre></div><div class="output"><div class="title">Output</div><pre>
+5
+5
+3
+1
+0
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 4
+-1 -1 7
+1 1 4
+1 0 2
+-3 -3
+0 1
+4 4
+-3 4
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 4</div><div class="test-example-line test-example-line-even test-example-line-0">-1 -1 7</div><div class="test-example-line test-example-line-even test-example-line-0">1 1 4</div><div class="test-example-line test-example-line-even test-example-line-0">1 0 2</div><div class="test-example-line test-example-line-even test-example-line-0">-3 -3</div><div class="test-example-line test-example-line-even test-example-line-0">0 1</div><div class="test-example-line test-example-line-even test-example-line-0">4 4</div><div class="test-example-line test-example-line-even test-example-line-0">-3 4</div></pre></div><div class="output"><div class="title">Output</div><pre>
+1
+3
+0
+1
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><center><img class="tex-graphics" src="https://espresso.codeforces.com/af6847aa48dc02d162262890206cb4c27df6357c.png" style="max-width: 100.0%;max-height: 100.0%;" width="265px" /></center><p><span class="tex-font-style-bf">Explanation for example 2</span></p><center><img class="tex-graphics" src="https://espresso.codeforces.com/98a4e2ea147310299f18b0ab0addcaef281315c4.png" style="max-width: 100.0%;max-height: 100.0%;" width="265px" /></center></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="E" data-uuid="ps_e5af2e79b6c67449cde2b2da850fa8e577793635">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">E. Estante</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/21a231c3b5c3ff2b06ef6d9822338c6c0015a7de.png" style="max-width: 100.0%;max-height: 100.0%;" width="76px" /></center><p>Ada Lovelace é apaixonada por livros, tanto que já perdeu as contas de quantos possui. O que ela nunca perde é a mania de organização: cada livro tem um identificador numérico distinto, e ela insiste em mantê-los sempre em ordem crescente por esse identificador, arrumados em uma estante com uma quantidade infinita de prateleiras (numeradas a partir de $$$1$$$, de cima para baixo) e espaço para exatamente $$$4$$$ livros por prateleira (colunas numeradas de $$$1$$$ a $$$4$$$, da esquerda para a direita).</p><p>Para colocar seus amados livros na sua estante, ela segue uma regra simples: nada de espaços vazios entre os livros. O livro de menor identificador vai para a prateleira $$$1$$$, coluna $$$1$$$; o segundo menor, prateleira $$$1$$$, coluna $$$2$$$; o quinto menor, prateleira $$$2$$$, coluna $$$1$$$; e assim por diante, preenchendo cada prateleira até o fim antes de começar a próxima.</p><p>O problema é que Ada vive comprando livros novos na Livraria Amadeu, seu lugar preferido de Belo Horizonte. Além disso, de vez em quando, ela também doa alguns dos livros que já tem. A cada compra ou doação, a estante inteira pode precisar ser reorganizada para que a regra continue valendo. Cansada de refazer as contas na mão toda vez que quer descobrir onde um livro específico foi parar, Ada pede a sua ajuda.</p><p>Dado o conjunto inicial de livros na estante, processe $$$Q$$$ operações de três tipos: </p><ul><li><span class="tex-font-style-tt">1 x</span>: adicione à estante o livro de identificador $$$x$$$; </li><li><span class="tex-font-style-tt">2 x</span>: remova da estante o livro de identificador $$$x$$$; </li><li><span class="tex-font-style-tt">3 x</span>: informe em qual prateleira e em qual coluna está o livro de identificador $$$x$$$. </li></ul></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada contém dois inteiros $$$N$$$ e $$$Q$$$ ($$$1 \leq N \leq 1000$$$, $$$1 \leq Q \leq 1000$$$), a quantidade inicial de livros na estante e a quantidade de operações, respectivamente.</p><p>A segunda linha contém $$$N$$$ inteiros distintos $$$X_1, X_2, \ldots, X_N$$$ ($$$1 \leq X_i \leq 10^{9}$$$), os identificadores dos livros que estão inicialmente na estante, em ordem arbitrária.</p><p>Cada uma das $$$Q$$$ linhas seguintes descreve uma operação e contém dois inteiros $$$t$$$ e $$$x$$$ ($$$1 \leq t \leq 3$$$, $$$1 \leq x \leq 10^{9}$$$), o tipo da operação e o identificador do livro, respectivamente.</p><p>É garantido que:</p><ul><li> em uma operação do tipo $$$1$$$, o livro de identificador $$$x$$$ não está na estante naquele momento; </li><li> em operações dos tipos $$$2$$$ e $$$3$$$, o livro de identificador $$$x$$$ está na estante naquele momento; </li><li> existe pelo menos uma operação do tipo $$$3$$$. </li></ul></div><div class="output-specification"><div class="section-title">Output</div><p>Para cada operação do tipo $$$3$$$, na ordem em que aparecem na entrada, imprima uma linha contendo dois inteiros $$$i$$$ e $$$j$$$, indicando que o livro consultado está na prateleira $$$i$$$, coluna $$$j$$$.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="5 4
+7 3 10 1 5
+3 10
+1 4
+3 10
+3 1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5 4</div><div class="test-example-line test-example-line-even test-example-line-0">7 3 10 1 5</div><div class="test-example-line test-example-line-even test-example-line-0">3 10</div><div class="test-example-line test-example-line-even test-example-line-0">1 4</div><div class="test-example-line test-example-line-even test-example-line-0">3 10</div><div class="test-example-line test-example-line-even test-example-line-0">3 1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2 1
+2 2
+1 1
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="8 6
+15 2 42 8 23 4 16 11
+3 16
+2 4
+3 16
+1 50
+2 42
+3 50
+">
+<div class="test-example-line test-example-line-even test-example-line-0">8 6</div><div class="test-example-line test-example-line-even test-example-line-0">15 2 42 8 23 4 16 11</div><div class="test-example-line test-example-line-even test-example-line-0">3 16</div><div class="test-example-line test-example-line-even test-example-line-0">2 4</div><div class="test-example-line test-example-line-even test-example-line-0">3 16</div><div class="test-example-line test-example-line-even test-example-line-0">1 50</div><div class="test-example-line test-example-line-even test-example-line-0">2 42</div><div class="test-example-line test-example-line-even test-example-line-0">3 50</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2 2
+2 1
+2 3
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Inicialmente, os livros ficam organizados na estante da seguinte forma:</p><center><table class="tex-tabular"><tbody><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$1$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$3$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$5$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$7$$$</td></tr><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$10$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"> </td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"> </td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"> </td></tr></tbody></table></center><p>Logo, o livro $$$10$$$ está na prateleira $$$2$$$, coluna $$$1$$$. Após a adição do livro $$$4$$$, a estante fica assim:</p><center><table class="tex-tabular"><tbody><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$1$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$3$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$4$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$5$$$</td></tr><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$7$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$10$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"> </td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"> </td></tr></tbody></table></center><p>Agora, o livro $$$10$$$ está na prateleira $$$2$$$, coluna $$$2$$$, e o livro $$$1$$$ continua na prateleira $$$1$$$, coluna $$$1$$$.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Inicialmente, o livro $$$16$$$ está na prateleira $$$2$$$, coluna $$$2$$$. Ao remover o livro $$$4$$$, todos os livros com identificador maior que $$$4$$$ se deslocam uma posição para trás, e o livro $$$16$$$ passa a ocupar a prateleira $$$2$$$, coluna $$$1$$$.</p><p>Depois de adicionar o livro $$$50$$$ e remover o livro $$$42$$$, a estante fica assim:</p><center><table class="tex-tabular"><tbody><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$2$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$8$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$11$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$15$$$</td></tr><tr><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$16$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$23$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom">$$$50$$$</td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top tex-tabular-border-bottom"></td></tr></tbody></table></center><p>Portanto, o livro $$$50$$$ está na prateleira $$$2$$$, coluna $$$3$$$.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="F" data-uuid="ps_72e6ac6c70fd3009643d57849cabf65742659700">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">F. Divisórias de Brigadeiros</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/742b5ac4944b296478c1cbbf6ae93c5d7f6e73b1.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>A confeiteira mais famosa de Belo Horizonte, Estela Baron, está preparando seus famosos brigadeiros gourmet para servir às competidoras durante a Maratona Minas de Minas deste ano. Para isso, ela preparou $$$M$$$ brigadeiros especialmente para o evento, mas esqueceu de comprar uma caixa para levá-los!</p><p>Vasculhando o armário de casa, encontrou apenas uma caixa bem peculiar: retangular, alinhada em fila única, com espaço para exatamente $$$N$$$ brigadeiros. Estela ficou aliviada, pois $$$M \leq N$$$, então a caixa serviria perfeitamente! Só que, ao começar a organizar os doces, percebeu um problema: brigadeiros colocados em espaços adjacentes ($$$i$$$ e $$$i+1$$$) grudam um no outro, arruinando a apresentação!</p><p>Para resolver isso, Estela teve uma ideia: usar tiras de papel manteiga como divisórias improvisadas. Colocando uma divisória entre dois espaços, os brigadeiros adjacentes a ela ficam protegidos e não grudam entre si. O problema é que ela tem pouco papel manteiga sobrando em casa, então quer usar o menor número possível de divisórias.</p><p>Ajude Estela a descobrir o número mínimo $$$K$$$ de divisórias necessárias para acomodar os $$$M$$$ brigadeiros nos $$$N$$$ espaços da caixa, e apresente uma configuração válida com a posição dos brigadeiros e das divisórias. É garantido que sempre existe uma solução.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada consiste de uma única linha contendo dois inteiros $$$N$$$ e $$$M$$$ ($$$1 \leq M \leq N \leq 2 \times 10^{5}$$$), o número de espaços da caixa e o número de brigadeiros de Estela, respectivamente.</p></div><div class="output-specification"><div class="section-title">Output</div><p>A primeira linha da saída deve conter um inteiro $$$K$$$, o número mínimo de divisórias de papel manteiga necessárias.</p><p>A segunda linha da saída deve conter uma única string, exibindo uma configuração válida da caixa. O caractere <span class="tex-font-style-tt">B</span> indica que um brigadeiro foi colocado naquela posição, o caractere <span class="tex-font-style-tt">-</span> indica que a posição está vazia (sem brigadeiro) e o caractere <span class="tex-font-style-tt">|</span> indica uma divisória de papel manteiga. <span class="tex-font-style-bf">Note que</span>: a soma das ocorrências de <span class="tex-font-style-tt">B</span> e <span class="tex-font-style-tt">-</span> deve ser exatamente $$$N$$$.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="3 2
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 2</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0
+B-B
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 3
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 3</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2
+B|B|B
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="6 4
+">
+<div class="test-example-line test-example-line-even test-example-line-0">6 4</div></pre></div><div class="output"><div class="title">Output</div><pre>
+1
+B|B-B-B
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Nesse exemplo, conseguimos colocar os $$$2$$$ brigadeiros nos $$$3$$$ espaços sem utilizar nenhuma divisória.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Nesse exemplo, precisamos adicionar $$$2$$$ divisórias para conseguirmos colocar os $$$3$$$ brigadeiros.</p><p><span class="tex-font-style-bf">Explanation for example 3</span></p><p>Nesse exemplo, conseguimos colocar os $$$4$$$ brigadeiros utilizando de apenas $$$1$$$ divisória. É possível provar que esse o mínimo possível.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="G" data-uuid="ps_eeb586e90be5495a77fcb9b60224a4046825b4f0">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">G. Operação Sanrio</div><div class="time-limit"><div class="property-title">time limit per test</div>8 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/e8e705e1d835f52ec7f76e22c7d2685fa78ebe22.png" style="max-width: 100.0%;max-height: 100.0%;" width="113px" /></center><p>Uma tempestade interrompeu o piquenique de Hello Kitty e seus amigos Kuromi, Cinnamoroll, My Melody, Pompompurin e Keroppi. Árvores caíram, bloquearam trilhas e separaram o grupo. Agora, Hello Kitty precisa resgatar seus amigos!</p><p>O mapa da floresta é representado por uma matriz de caracteres com $$$N$$$ linhas e $$$M$$$ colunas. O caractere <span class="tex-font-style-tt">.</span> representa um caminho livre, <span class="tex-font-style-tt">#</span> representa uma árvore caída e <span class="tex-font-style-tt">H</span> indica a posição inicial de Hello Kitty. Seus amigos são representados por <span class="tex-font-style-tt">K</span>, <span class="tex-font-style-tt">C</span>, <span class="tex-font-style-tt">M</span>, <span class="tex-font-style-tt">P</span> e <span class="tex-font-style-tt">Q</span>, respectivamente.</p><p>A cada passo, Hello Kitty pode se mover para uma célula adjacente acima, abaixo, à esquerda ou à direita, sem sair da matriz nem passar por árvores caídas. Ela pode revisitar células e passar pelas posições dos personagens. Um amigo é resgatado assim que ela visita a célula em que ele está.</p><p>Determine o número máximo de amigos que Hello Kitty consegue resgatar e o menor número de passos necessário para resgatar essa quantidade de amigos. Hello Kitty pode terminar o percurso em qualquer célula, sem precisar voltar à posição inicial.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada contém dois inteiros $$$N$$$ e $$$M$$$ ($$$1 \leq N \leq 10^{4}$$$, $$$1 \leq M \leq 10^{4}$$$, $$$N \cdot M \leq 10^{4}$$$), o número de linhas e o número de colunas da matriz, respectivamente.</p><p>Cada uma das $$$N$$$ linhas seguintes contém $$$M$$$ caracteres, representando uma linha da matriz com os símbolos descritos acima.</p><p>É garantido que cada um dos caracteres <span class="tex-font-style-tt">H</span>, <span class="tex-font-style-tt">K</span>, <span class="tex-font-style-tt">C</span>, <span class="tex-font-style-tt">M</span>, <span class="tex-font-style-tt">P</span> e <span class="tex-font-style-tt">Q</span> aparece exatamente uma vez na matriz.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima uma única linha contendo dois inteiros separados por um espaço: o número máximo de amigos que Hello Kitty consegue resgatar e o número mínimo de passos necessário para resgatar essa quantidade de amigos, nessa ordem.</p><p>Se nenhum amigo puder ser alcançado, imprima <span class="tex-font-style-tt">0 0</span>.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="1 7
+K.HCMPQ
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1 7</div><div class="test-example-line test-example-line-even test-example-line-0">K.HCMPQ</div></pre></div><div class="output"><div class="title">Output</div><pre>
+5 8
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 5
+H.K#C
+.#.#Q
+M..#P
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 5</div><div class="test-example-line test-example-line-even test-example-line-0">H.K#C</div><div class="test-example-line test-example-line-even test-example-line-0">.#.#Q</div><div class="test-example-line test-example-line-even test-example-line-0">M..#P</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2 6
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="3 5
+KC#..
+M#H#.
+PQ#..
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 5</div><div class="test-example-line test-example-line-even test-example-line-0">KC#..</div><div class="test-example-line test-example-line-even test-example-line-0">M#H#.</div><div class="test-example-line test-example-line-even test-example-line-0">PQ#..</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0 0
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Hello Kitty pode dar $$$2$$$ passos para a esquerda para resgatar Kuromi e, em seguida, $$$6$$$ passos para a direita para resgatar os demais amigos, totalizando $$$8$$$ passos. Todos os $$$5$$$ amigos são resgatados.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Apenas Kuromi e My Melody podem ser alcançados. Hello Kitty pode resgatar Kuromi com $$$2$$$ passos para a direita, voltar à posição inicial com $$$2$$$ passos para a esquerda e resgatar My Melody com $$$2$$$ passos para baixo, totalizando $$$6$$$ passos.</p><p><span class="tex-font-style-bf">Explanation for example 3</span></p><p>Hello Kitty está cercada por árvores caídas e não consegue alcançar nenhum amigo. Portanto, o máximo de amigos resgatados e o mínimo de passos são ambos $$$0$$$.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="H" data-uuid="ps_e7e844fe45555fb08d1d0b37b8fad2761b6dc4b1">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">H. Esse ou aquele</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/02c295521801cb74b263e4e306fd54072f18405a.png" style="max-width: 100.0%;max-height: 100.0%;" width="189px" /></center><p>Maria Clara Fontes é uma influencer muito famosa no Tico-Teco, uma rede social extremamente popular. Em seu perfil, ela frequentemente compartilha seus rankings internos sobre os mais diversos assuntos (como o ranking das bicicletas mais bonitas ou das melhores músicas do ano).</p><p>Atualmente, uma nova <span class="tex-font-style-it">trend</span> (brincadeira viral) tomou conta do aplicativo: o influencer define seu ranking para $$$N$$$ itens e escolhe uma ordem para apresentá-los e compará-los um a um ao público. Para gerar o máximo de engajamento, a cada comparação o influencer mantém visível o item de melhor ranking visto até aquele momento. Assim, uma <span class="tex-font-style-bf">troca</span> ocorre sempre que o item da apresentação atual possui um ranking melhor do que o de todos os itens apresentados antes dele.</p><p>Maria Clara possui um ranking interno fixado para $$$N$$$ itens diferentes, onde cada item possui um nível de preferência distinto de $$$1$$$ a $$$N$$$ (sendo $$$1$$$ o item com o melhor ranking e $$$N$$$ o item com o menor/pior ranking).</p><p>Para maximizar o engajamento de seu próximo vídeo, Maria Clara precisa definir uma ordem de apresentação dos $$$N$$$ itens de forma que ocorram exatamente $$$\lfloor N/2 \rfloor$$$ (o piso da divisão inteira por $$$2$$$) trocas do melhor item durante a apresentação.</p><p>Dado um inteiro $$$N$$$, ajude Maria Clara a encontrar qualquer ordem válida de apresentação dos itens.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada consiste em uma única linha contendo um inteiro $$$N$$$ ($$$1 \leq N \leq 100000$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima uma única linha contendo $$$N$$$ inteiros distintos separados por espaço, representando uma ordem válida de apresentação dos itens (identificados por seus ranks de $$$1$$$ a $$$N$$$) que resulte em exatamente $$$\lfloor N/2 \rfloor$$$ trocas. Caso existam múltiplas soluções válidas, imprima qualquer uma delas. É garantido que sempre existe ordem válida.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="7
+">
+<div class="test-example-line test-example-line-even test-example-line-0">7</div></pre></div><div class="output"><div class="title">Output</div><pre>
+7 5 6 2 1 3 4
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="4
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div></pre></div><div class="output"><div class="title">Output</div><pre>
+3 4 2 1
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>O melhor item a cada rodada é: $$$7 \to 5 \to 5 \to 2 \to 1 \to 1 \to 1$$$. Logo temos três trocas de melhor item ($$$7\to 5$$$, $$$5\to 2$$$ e $$$2 \to 1$$$), exatamente o que queríamos ($$$\lfloor 7/2 \rfloor = 3$$$ trocas).</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>O melhor item a cada rodada é: $$$3 \to 3 \to 2 \to 1$$$. Logo temos duas trocas de melhor item ($$$3\to 2$$$ e $$$2\to 1$$$), exatamente o que queríamos ($$$\lfloor 4/2 \rfloor = 2$$$ trocas).</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="I" data-uuid="ps_f317fd8e7cc75e7b6e490098d065b56b1d182ec7">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">I. Sexta-feira 13</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/b9bdb5ad9ed05241409c63b1c14e75a391953877.png" style="max-width: 100.0%;max-height: 100.0%;" width="76px" /></center><p>O gênero de filmes favorito de Maryam Mirzakhani é terror! Hoje, ela resolveu assistir a um filme da série <span class="tex-font-style-it">Sexta-feira 13</span>, com seu vilão favorito, Jason Voorhees. Só que, no meio do filme, surgiu uma dúvida: quantos dias faltam para a próxima sexta-feira 13? Maryam não consegue mais prestar atenção no filme e precisa da sua ajuda para resolver isso!</p><p>Felizmente, no mundo onde ela vive, todos os meses têm exatamente $$$30$$$ dias e as semanas seguem a mesma sequência de sete dias que as nossas. Dados o dia da semana e o dia do mês de hoje, determine quantos dias faltam para a próxima sexta-feira 13.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada consiste de uma única linha contendo uma string $$$S$$$ e um inteiro $$$D$$$ ($$$1 \leq D \leq 30$$$), representando o dia da semana e o dia do mês de hoje, respectivamente.</p><p>A string $$$S$$$ é uma das seguintes: <span class="tex-font-style-tt">segunda-feira</span>, <span class="tex-font-style-tt">terca-feira</span>, <span class="tex-font-style-tt">quarta-feira</span>, <span class="tex-font-style-tt">quinta-feira</span>, <span class="tex-font-style-tt">sexta-feira</span>, <span class="tex-font-style-tt">sabado</span> ou <span class="tex-font-style-tt">domingo</span>. Os nomes são escritos em letras minúsculas, sem acentos e sem cedilha.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro representando quantos dias faltam para a próxima sexta-feira 13. Se hoje já for sexta-feira 13, imprima $$$0$$$. É garantido que sempre se chegará a uma próxima sexta-feira 13.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="terca-feira 10
+">
+<div class="test-example-line test-example-line-even test-example-line-0">terca-feira 10</div></pre></div><div class="output"><div class="title">Output</div><pre>
+3
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="sabado 30
+">
+<div class="test-example-line test-example-line-even test-example-line-0">sabado 30</div></pre></div><div class="output"><div class="title">Output</div><pre>
+13
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="sexta-feira 13
+">
+<div class="test-example-line test-example-line-even test-example-line-0">sexta-feira 13</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="sabado 14
+">
+<div class="test-example-line test-example-line-even test-example-line-0">sabado 14</div></pre></div><div class="output"><div class="title">Output</div><pre>
+209
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Hoje é terça-feira, dia $$$10$$$. Daqui a $$$3$$$ dias será sexta-feira, dia $$$13$$$.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>O dia seguinte é domingo, dia $$$1$$$ do próximo mês. A próxima sexta-feira 13 será daqui a $$$13$$$ dias.</p><p><span class="tex-font-style-bf">Explanation for example 3</span></p><p>Hoje já é sexta-feira 13, então a resposta é $$$0$$$.</p><p><span class="tex-font-style-bf">Explanation for example 4</span></p><p>O dia anterior foi sexta-feira 13. Como hoje já é sábado, será necessário esperar $$$209$$$ dias pela próxima ocorrência.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="J" data-uuid="ps_15de03a177651c9c59dbf850dfddf8353f2eb3de">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">J. Troco</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/99aa21399ee4b2a20a4d985b6d8c3f5dcfed5944.png" style="max-width: 100.0%;max-height: 100.0%;" width="76px" /></center><p>Margaret Hamilton é muito atenta às suas finanças e sempre fica de olho no troco quando vai ao supermercado. O problema é que o caixa desse mercado nunca tem moedas e adotou uma regra rígida de arredondamento para o valor total de qualquer compra: se a parte dos centavos for maior ou igual a $$$50$$$, eles arredondam o valor da compra para cima (cobrando um real inteiro a mais e zerando os centavos); caso contrário, eles arredondam para baixo, simplesmente esquecendo os centavos.</p><p>Hoje, Margaret quer comprar $$$X$$$ itens, onde o $$$i$$$-ésimo item custa $$$r_i$$$ reais e $$$c_i$$$ centavos. Lembrando que $$$100$$$ centavos equivalem a $$$1$$$ real, ela percebeu que a regra do supermercado pode ser vantajosa dependendo de como ela decide pagar no caixa. O arredondamento é aplicado ao valor final de cada pagamento. Assim, Margaret pensou em duas estratégias possíveis: </p><ul><li> Passar todos os produtos de uma vez, e o arredondamento ocorre apenas uma vez no valor total da soma. </li><li> Passar os produtos separados, um por um, e o arredondamento é aplicado individualmente sobre o preço de cada item. </li></ul><p>Sabendo os preços de todos os produtos, determine o valor mínimo que Margaret gastará se escolher a estratégia mais vantajosa entre comprar tudo junto ou comprar um item de cada vez.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha da entrada contém um inteiro $$$X$$$ ($$$1 \leq X \leq 1000$$$), representando a quantidade de itens que Margaret deseja comprar.</p><p>As $$$X$$$ linhas seguintes contêm, cada uma, dois inteiros $$$r_i$$$ ($$$0 \leq r_i \leq 1000$$$) e $$$c_i$$$ ($$$0 \leq c_i \leq 99$$$), representando respectivamente o valor em reais e o valor em centavos do $$$i$$$-ésimo item.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro representando o menor valor total, em reais inteiros, que Margaret pagará pela sua compra.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="3
+1 20
+4 30
+2 1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3</div><div class="test-example-line test-example-line-even test-example-line-0">1 20</div><div class="test-example-line test-example-line-even test-example-line-0">4 30</div><div class="test-example-line test-example-line-even test-example-line-0">2 1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+7
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="4
+1 60
+1 40
+2 50
+3 99
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div><div class="test-example-line test-example-line-even test-example-line-0">1 60</div><div class="test-example-line test-example-line-even test-example-line-0">1 40</div><div class="test-example-line test-example-line-even test-example-line-0">2 50</div><div class="test-example-line test-example-line-even test-example-line-0">3 99</div></pre></div><div class="output"><div class="title">Output</div><pre>
+9
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Ao comprar os itens juntos eles custam R$ $$$7,51$$$, o que é arredondado para R$ $$$8,00$$$.</p><p>Ao comprar os itens separados, cada um deles é arrendondado para baixo, logo o valor total é R$ $$$7,00$$$ e Margaret paga menos comprando todos separadamente.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 1em;"
+        >
+
+
+<div class="problemindexholder" problemindex="K" data-uuid="ps_5fcd7ff127251f66e8b322105ffab82e86c50afe">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">K. Alpha</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><center><img class="tex-graphics" src="https://espresso.codeforces.com/ec72dada1100557e6c8e83f9c3eec73313714bd4.png" style="max-width: 100.0%;max-height: 100.0%;" width="189px" /></center><p>A Alphabot é uma empresa de tecnologia que usa pesquisa e computação para desenvolver estratégias automatizadas de investimento. Por lá, algoritmos trabalham a todo vapor no mercado financeiro!</p><p>Imagine que a equipe resolveu organizar uma competição de robôs em um mercado fictício. Cada robô recebeu uma quantia inicial para investir e, nessa competição, todos terminaram com pelo menos o mesmo valor que receberam. Agora chegou a hora de entregar os prêmios!</p><p>Um robô recebe o título de <span class="tex-font-style-bf">&quot;Bot Super Bacana&quot;</span> se conseguiu um lucro <span class="tex-font-style-bf">maior ou igual a $$$100\%$$$ do valor inicial</span>. Caso contrário, recebe o título de <span class="tex-font-style-bf">&quot;Bot Bacana&quot;</span>. O lucro é a diferença entre o valor final e o valor inicial.</p><p>Por exemplo, se um robô começou com $$$100$$$ reais e terminou com $$$200$$$ reais, seu lucro foi de $$$100$$$ reais, exatamente $$$100\%$$$ do valor inicial. Portanto, ele é um <span class="tex-font-style-bf">&quot;Bot Super Bacana&quot;</span>.</p><p>Dados os valores inicial e final de um robô, ajude a equipe a descobrir qual título ele deve receber.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A única linha da entrada contém dois inteiros $$$I$$$ e $$$F$$$ ($$$1 \leq I \leq F \leq 10^{9}$$$), representando, respectivamente, o valor inicial e o valor final do robô, em reais.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima uma única linha contendo <span class="tex-font-style-tt">Bot Super Bacana</span> se o lucro do robô foi maior ou igual a $$$100\%$$$ do valor inicial, ou <span class="tex-font-style-tt">Bot Bacana</span> caso contrário.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="100 150
+">
+<div class="test-example-line test-example-line-even test-example-line-0">100 150</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Bot Bacana
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="100 200
+">
+<div class="test-example-line test-example-line-even test-example-line-0">100 200</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Bot Super Bacana
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="100 300
+">
+<div class="test-example-line test-example-line-even test-example-line-0">100 300</div></pre></div><div class="output"><div class="title">Output</div><pre>
+Bot Super Bacana
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>O lucro foi de $$$50$$$ reais, ou seja, $$$50\%$$$ do valor inicial. Portanto, o título é <span class="tex-font-style-tt">Bot Bacana</span>.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>O lucro foi de $$$100$$$ reais, exatamente $$$100\%$$$ do valor inicial. A igualdade também vale para o título <span class="tex-font-style-tt">Bot Super Bacana</span>.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div><a href="https://codeforces.com/">Codeforces</a> (c) Copyright 2010-2026 Mike Mirzayanov</div>
+        <div>The only programming contests Web 2.0 platform</div>
+
+    </div>
+
+</div>
+</div>
+    <script type="application/javascript">
+        if ('serviceWorker' in navigator && 'fetch' in window && 'caches' in window) {
+            navigator.serviceWorker.register('/service-worker-62777.js')
+                .then(function (registration) {
+                    console.log('Service worker registered: ', registration);
+                })
+                .catch(function (error) {
+                    console.log('Registration failed: ', error);
+                });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71cdf1e7ba92b23',t:'MTc5ODU4OTk1MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71cdf1e7ba92b23',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

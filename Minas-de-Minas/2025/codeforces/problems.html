@@ -1,0 +1,1290 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-743380-5"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-743380-5');
+        </script>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="X-Csrf-Token" content="5a93af385ea02a442e492a4d31a94548"/>
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=0.01"/>
+    <meta name="robots" content="noai">
+    <meta name="robots" content="noimageai">
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery-1.8.3.js"></script>
+    <script type="application/javascript">
+        window.locale = "en";
+        window.standaloneContest = false;
+        function adjustViewport() {
+            var screenWidthPx = Math.min($(window).width(), window.screen.width);
+            var siteWidthPx = 1100; // min width of site
+            var ratio = Math.min(screenWidthPx / siteWidthPx, 1.0);
+            var viewport = "width=device-width, initial-scale=" + ratio;
+            $('#viewport').attr('content', viewport);
+            var style = $('<style>html * { max-height: 1000000px; }</style>');
+            $('html > head').append(style);
+        }
+
+        if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {
+            adjustViewport();
+        }
+
+        /* Protection against trailing dot in domain. */
+        let hostLength = window.location.host.length;
+        if (hostLength > 1 && window.location.host[hostLength - 1] === '.') {
+            window.location = window.location.protocol + "//" + window.location.host.substring(0, hostLength - 1);
+        }
+    </script>
+
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="-1">
+    <meta http-equiv="profileName" content="n2">
+    <meta name="google-site-verification" content="OTd2dN5x4nS4OPknPI9JFg36fKxjqY0i1PSfFPv_J90"/>
+    <meta property="fb:admins" content="100001352546622" />
+    <meta property="og:image" content="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="1024" />
+        <meta property="og:image:alt" content="Codeforces" />
+    <link rel="image_src" href="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+    <meta property="og:title" content="Problems - Codeforces"/>
+    <meta property="og:description" content=""/>
+    
+    <meta property="og:site_name" content="Codeforces"/>
+    
+    
+    
+    
+    
+    
+    <meta name="utc_offset" content="+03:00"/>
+    <meta name="verify-reformal" content="f56f99fd7e087fb6ccb48ef2" />
+    <title>Problems - Codeforces</title>
+        <meta name="description" content="Codeforces. Programming competitions and contests, programming community" />
+        <meta name="keywords" content="programming algorithm contest competition informatics olympiads c++ java graphs vkcup" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/font-awesome.min.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/line-awesome.min.css" type="text/css" charset="utf-8" />
+
+        <link rel="preconnect" href="https://challenges.cloudflare.com">
+        <link rel="dns-prefetch" href="https://challenges.cloudflare.com">
+        <style type="text/css">@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+        <style type="text/css">@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}</style>
+
+
+    <link rel="apple-touch-icon" sizes="57x57" href="//codeforces.com/codeforces.org/s/62777/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="//codeforces.com/codeforces.org/s/62777/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="//codeforces.com/codeforces.org/s/62777/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="//codeforces.com/codeforces.org/s/62777/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="//codeforces.com/codeforces.org/s/62777/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="//codeforces.com/codeforces.org/s/62777/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="//codeforces.com/codeforces.org/s/62777/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="//codeforces.com/codeforces.org/s/62777/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="//codeforces.com/codeforces.org/s/62777/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="//codeforces.com/codeforces.org/s/62777/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="//codeforces.com/codeforces.org/s/62777/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="//codeforces.com/codeforces.org/s/62777/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="//codeforces.com/codeforces.org/s/62777/favicon-16x16.png">
+    <link rel="manifest" href="https://codeforces.com/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="//codeforces.com/codeforces.org/s/62777/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--CombineResourcesFilter-->
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/prettify.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/clear.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/ttypography.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/problem-statement.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/second-level-menu.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/roundbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/datatable.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/table-form.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/topic.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.jgrowl.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/facebox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.wysiwyg.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.autocomplete.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/codeforces.datepick.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/colorbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.drafts.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/community.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/groups.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/sidebar-menu.css" type="text/css" charset="utf-8" />
+
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+    });
+    MathJax.Hub.Register.StartupHook("End", function () {
+        Codeforces.runMathJaxListeners();
+    });
+    </script>
+    <script type="text/javascript" async
+            src="https://codeforces.com/mathjax.codeforces.org/MathJax.js?config=TeX-AMS_HTML-full"
+    >
+    </script>
+    <!-- /MathJax -->
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/prettify/prettify.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/moment-with-locales.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/pushstream.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.easing.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.lavalamp.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.jgrowl.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.swipe.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.hotkeys.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/facebox.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.wysiwyg.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.colorpicker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.table.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.image.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.link.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.autocomplete.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.datepick.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ie6blocker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ba-bbq.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.drafts.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/clipboard.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/autosize.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/sjcl.js"></script>
+    <script type="text/javascript" src="https://codeforces.com/scripts/8671d519788e502f1c71b05be3fffff8/en/codeforces-options.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/codeforces.js?v=20261216"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/EventCatcher.js?v=20160131"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/preparedVerdictFormats-en.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/confetti.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/purify.min.js"></script>
+    <!--/CombineResourcesFilter-->
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/skins/markitup/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/style.css" type="text/css" charset="utf-8" />
+
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/jquery.markitup.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/set.js"></script>
+
+    <!--[if IE]>
+    <style>
+        #sidebar {
+            padding-left: 1em;
+            margin: 1em 1em 1em 0;
+        }
+    </style>
+    <![endif]-->
+
+
+
+
+</head>
+<body class=" "><span style='display:none;' class='csrf-token' data-csrf='5a93af385ea02a442e492a4d31a94548'>&nbsp;</span>
+
+<!-- .notificationTextCleaner used in Codeforces.showAnnouncements() -->
+<div class="notificationTextCleaner" style="font-size: 0"></div>
+<div class="button-up" style="display: none; opacity: 0.7; width: 50px; height:100%; position: fixed; left: 0; top: 0; cursor: pointer; text-align: center; line-height: 35px; color: #d3dbe4; font-weight: bold; font-size: 3.0rem;"><i class="icon-circle-arrow-up"></i></div>
+<div class="verdictPrototypeDiv" style="display: none;"></div>
+
+<!-- Codeforces JavaScripts. -->
+<script type="text/javascript">
+    String.prototype.hashCode = function() {
+        var hash = 0, i, chr;
+        if (this.length === 0) return hash;
+        for (i = 0; i < this.length; i++) {
+            chr   = this.charCodeAt(i);
+            hash  = ((hash << 5) - hash) + chr;
+            hash |= 0; // Convert to 32bit integer
+        }
+        return hash;
+    };
+
+    var queryMobile = Codeforces.queryString.mobile;
+    if (queryMobile === "true" || queryMobile === "false") {
+        Codeforces.putToStorage("useMobile", queryMobile === "true");
+    } else {
+        var useMobile = Codeforces.getFromStorage("useMobile");
+        if (useMobile === true || useMobile === false) {
+            if (useMobile != false) {
+                Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", useMobile));
+            }
+        }
+    }
+</script>
+
+<script type="text/javascript">
+    if (window.parent.frames.length > 0) {
+        window.stop();
+    }
+</script>
+
+
+
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+    (function () {
+        jQuery.expr[':'].containsCI = function(elem, index, match) {
+            return !match || !match.length || match.length < 4 || !match[3] || (
+                    elem.textContent || elem.innerText || jQuery(elem).text() || ''
+            ).toLowerCase().indexOf(match[3].toLowerCase()) >= 0;
+        }
+    }(jQuery));
+
+    $.ajaxPrefilter(function(options, originalOptions, xhr) {
+        var csrf = Codeforces.getCsrfToken();
+
+        if (csrf) {
+            var data = originalOptions.data;
+            if (originalOptions.data !== undefined) {
+                if (Object.prototype.toString.call(originalOptions.data) === '[object String]') {
+                    data = $.deparam(originalOptions.data);
+                }
+            } else {
+                data = {};
+            }
+            options.data = $.param($.extend(data, { csrf_token: csrf }));
+        }
+    });
+
+    window.getCodeforcesServerTime = function(callback) {
+        $.post("/data/time", {}, callback, "json");
+    }
+
+    window.updateTypography = function () {
+        $("div.ttypography code").addClass("tt");
+        $("div.ttypography pre>code").addClass("prettyprint").removeClass("tt");
+        $("div.ttypography table").addClass("bordertable");
+        prettyPrint();
+    }
+
+    $.ajaxSetup({ scriptCharset: "utf-8" ,contentType: "application/x-www-form-urlencoded; charset=UTF-8", headers: {
+        'X-Csrf-Token': Codeforces.getCsrfToken()
+    }, beforeSend: function(jqXHR, settings) {
+        const url = new URL(settings.url, window.location.href);
+        const urlHref = url.href;
+        url.searchParams.set('rv', Math.random().toString(36).substr(2, 9)); // Generate a random value
+        settings.url = url.href;
+    }});
+
+    window.updateTypography();
+    Codeforces.signForms();
+    Codeforces.applyDatatableJs("Hold Ctrl+Alt and click to hide column. Also, you can drag&drop columns to reorder them.");
+
+    setTimeout(function() {
+        $(".second-level-menu-list").lavaLamp({
+            fx: "backout",
+            speed: 700
+        });
+    }, 100);
+
+
+    Codeforces.countdown();
+    $("a[rel='photobox']").colorbox();
+
+
+    function showAnnouncements(json) {
+        if (json.t === "a") {
+            setTimeout(function() {
+               Codeforces.showAnnouncements(json.d, "en");
+            }, Math.random() * 500);
+        }
+    }
+
+    function showEventCatcherUserMessage(json) {
+        if (json.t === "s") {
+            var points = json.d[5];
+            var passedTestCount = json.d[7];
+            var judgedTestCount = json.d[8];
+            var verdict = preparedVerdictFormats[json.d[12]];
+            var verdictPrototypeDiv = $(".verdictPrototypeDiv");
+            verdictPrototypeDiv.html(verdict);
+            if (judgedTestCount != null && judgedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-judged").text(judgedTestCount);
+            }
+            if (passedTestCount != null && passedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-passed").text(passedTestCount);
+            }
+            if (points != null && points != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-points").text(points);
+            }
+            Codeforces.showMessage(verdictPrototypeDiv.text());
+        }
+    }
+
+    $(".clickable-title").each(function() {
+        var title = $(this).attr("data-title");
+        if (title) {
+            var tmp = document.createElement("DIV");
+            tmp.innerHTML = title;
+            $(this).attr("title", tmp.textContent || tmp.innerText || "");
+        }
+    });
+
+    $(".clickable-title").click(function() {
+        const title = $(this).attr("data-title");
+        const clazz = $(this).attr("data-clazz");
+        const props = {};
+        if (typeof (clazz) !== 'undefined') {
+            props['clazz'] = clazz;
+        }
+        if (title) {
+            Codeforces.alert(title, null, null, props);
+        } else {
+            Codeforces.alert($(this).attr("title"), null, null, props);
+        }
+    }).css("position", "relative").css("bottom", "3px");
+
+        Codeforces.showDelayedMessage();
+
+    Codeforces.reformatTimes();
+
+    //Codeforces.initializePubSub();
+    if (window.codeforcesOptions.subscribeServerUrl) {
+        window.eventCatcher = new EventCatcher(
+            window.codeforcesOptions.subscribeServerUrl,
+            [
+                Codeforces.getGlobalChannel(),
+                Codeforces.getUserChannel(),
+                Codeforces.getUserShowMessageChannel(),
+                Codeforces.getContestChannel(),
+                Codeforces.getParticipantChannel(),
+                Codeforces.getTalkChannel()
+            ]
+        );
+
+        if (Codeforces.getParticipantChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getParticipantChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getContestChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getContestChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getGlobalChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getGlobalChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserShowMessageChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserShowMessageChannel(), function(json) {
+                showEventCatcherUserMessage(json);
+            });
+        }
+    }
+
+    Codeforces.setupContestTimes("/group/YgJmumGtHD/data/contests");
+    Codeforces.setupSpoilers();
+    Codeforces.setupTutorials("/data/problemTutorial");
+        });
+    </script>
+
+
+<div id="body">
+<div style="width: 950px; margin: 0 auto;" class="compact-problemset">
+    <div id="header" style="position: relative; margin: 0;">
+        <div style="float:left;">
+    <a href="https://codeforces.com/"><img height="65" style="height: 65px;" src="//codeforces.com/codeforces.org/s/62777/images/ny-codeforces-logo-with-telegram-555x130.png" alt="Codeforces" title="Codeforces"/></a>
+        </div>
+        <div class="lang">
+            <div style="text-align: right;">
+                <a href="?locale=en"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/gb.png" title="In English" alt="In English"/></a>
+                <a href="?locale=ru"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/ru.png" title="По-русски" alt="По-русски"/></a>
+            </div>
+        </div>
+        <br style="clear: both;"/>
+    </div>
+
+    <br style="clear: both;"/>
+
+    <div style="text-align: center; font-size: 1.8rem; margin-bottom: 0.5em;"
+         class="caption">I Maratona de Programa&ccedil;&atilde;o Minas de Minas</div>
+    <div style="border-top: 1px solid #ccc; height: 1em;"></div>
+
+    <div class="problem-frames">
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+    <style>
+        #facebox .content:has(.diff-popup) {
+            width: 90vw;
+            max-width: 120rem !important;
+        }
+
+        .testCaseMarker {
+            position: absolute;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .diff-popup {
+            width: 90vw;
+            max-width: 120rem !important;
+            display: none;
+            overflow: auto;
+        }
+
+        .input-output-copier {
+            font-size: 1.2rem;
+            float: right;
+            color: #888 !important;
+            cursor: pointer;
+            border: 1px solid rgb(185, 185, 185);
+            padding: 3px;
+            margin: 1px;
+            line-height: 1.1rem;
+            text-transform: none;
+        }
+
+        .input-output-copier:hover {
+            background-color: #def;
+        }
+
+        .test-explanation textarea {
+            width: 100%;
+            height: 1.5em;
+        }
+
+        .pending-submission-message {
+            color: darkorange !important;
+        }
+    </style>
+    <script>
+        const OPENING_SPACE = String.fromCharCode(1001);
+        const CLOSING_SPACE = String.fromCharCode(1002);
+
+        const nodeToText = function (node, pre) {
+            let result = [];
+
+            if (node.tagName === "SCRIPT" || node.tagName === "math"
+                || (node.classList && node.classList.contains("text-hidden"))
+                || (node.classList && node.classList.contains("input-output-copier")))
+                return [];
+
+            if (node.tagName === "NOBR") {
+                result.push(OPENING_SPACE);
+            }
+
+            if (node.nodeType === Node.TEXT_NODE) {
+                let s = node.textContent;
+                if (!pre) {
+                    s = s.replace(/\s+/g, " ");
+                }
+                if (s.length > 0) {
+                    result.push(s);
+                }
+            }
+
+            if (pre && node.tagName === "BR") {
+                result.push("\n");
+            }
+
+            node.childNodes.forEach(function (child) {
+                result.push(nodeToText(child, node.tagName === "PRE").join(""));
+            });
+
+            if (node.tagName === "DIV"
+                || node.tagName === "P"
+                || node.tagName === "PRE"
+                || node.tagName === "UL"
+                || node.tagName === "LI"
+            ) {
+                result.push("\n");
+            }
+
+            if (node.tagName === "NOBR") {
+                result.push(CLOSING_SPACE);
+            }
+
+            return result;
+        }
+
+        const isSpecial = function (c) {
+            return c === ',' || c === '.' || c === ';' || c === ')' || c === ' ';
+        }
+
+        const convertStatementToText = function(statmentNode) {
+            const text = nodeToText(statmentNode, false).join("").replace(/ +/g, " ").replace(/\n\n+/g, "\n\n");
+            let result = [];
+            for (let i = 0; i < text.length; i++) {
+                const c = text.charAt(i);
+                if (c === OPENING_SPACE) {
+                    if (!((i > 0 && text.charAt(i - 1) === '(') || (result.length > 0 && result[result.length - 1] === ' '))) {
+                        result.push('+');
+                    }
+                } else if (c === CLOSING_SPACE) {
+                    if (!(i + 1 < text.length && isSpecial(text.charAt(i + 1)))) {
+                        result.push('-');
+                    }
+                } else {
+                    result.push(c);
+                }
+            }
+            return result.join("").split("\n").map(value => value.trim()).join("\n");
+        };
+    </script>
+    <div class="diff-popup">
+    </div>
+
+<div class="problemindexholder" problemindex="A" data-uuid="ps_3fd13a4790d06815b0d4ae98cf8aad3ea62e79ba">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">A. Pão de Queijo</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Em Minas Gerais, é muito comum tomar um bom café com deliciosos pães de queijo. Maria está organizando um café da tarde para seus amigos e quer garantir que todos recebam pelo menos dois pães de queijo.</p><p>Escreva um programa que, dado o número de convidados e a quantidade total de pães de queijo disponíveis, verifique se a quantidade é suficiente para atender a todos com pelo menos dois pães de queijo cada.</p></div><div class="input-specification"><div class="section-title">Input</div><p> A primeira linha contém um número inteiro $$$C$$$ ($$$1 \leq C \leq 10^4$$$), representando a quantidade de convidados. A segunda linha contém um número inteiro $$$P$$$ ($$$0 \leq P \leq 10^4$$$), representando a quantidade total de pães de queijo disponíveis.</p></div><div class="output-specification"><div class="section-title">Output</div><p>A saída contém uma única linha com o número 1 se houver pães de queijo suficientes para todos os convidados, ou 0 caso contrário.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="5
+12
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5</div><div class="test-example-line test-example-line-even test-example-line-0">12</div></pre></div><div class="output"><div class="title">Output</div><pre>
+1
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="4
+7
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div><div class="test-example-line test-example-line-even test-example-line-0">7</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+            window.changedTests = new Set();
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+        String.prototype.replaceAll = function (search, replace) {
+            return this.split(search).join(replace);
+        };
+
+        $(".sample-test .title").each(function () {
+            const preId = ("id" + Math.random()).replaceAll(".", "0");
+            const cpyId = ("id" + Math.random()).replaceAll(".", "0");
+
+            $(this).parent().find("pre").attr("id", preId);
+            const $copy = $("<div title='Copy' data-clipboard-target='#" + preId + "' id='" + cpyId + "' class='input-output-copier'>Copy</div>");
+            $(this).append($copy);
+
+            const clipboard = new Clipboard('#' + cpyId, {
+                text: function (trigger) {
+                    const pre = document.querySelector('#' + preId);
+                    if (isInteractionLog && pre.hasAttribute("data-content")) {
+                        return pre.getAttribute("data-content");
+                    }
+                    const lines = pre.querySelectorAll(".test-example-line");
+                    return Codeforces.filterClipboardText(pre.innerText, lines.length);
+                }
+            });
+
+            const isInput = $(this).parent().hasClass("input");
+            const isInteractionLog = $(this).parent().hasClass("interaction-log");
+
+            clipboard.on('success', function (e) {
+                if (isInput) {
+                    Codeforces.showMessage("The example input has been copied into the clipboard");
+                } else if (isInteractionLog) {
+                    Codeforces.showMessage("Copied to clipboard");
+                } else {
+                    Codeforces.showMessage("The example output has been copied into the clipboard");
+                }
+                e.clearSelection();
+            });
+        });
+
+        $(".test-form-item input").change(function () {
+            addPendingSubmissionMessage($($(this).closest("form")), "You changed the answer, do not forget to submit it if you want to save the changes");
+            const index = $(this).closest(".problemindexholder").attr("problemindex");
+            let test = "";
+            $(this).closest("form input").each(function () {
+                const test_ = $(this).attr("name");
+                if (test_ && test_.substring(0, 4) === "test") {
+                    test = test_;
+                }
+            });
+            if (index.length > 0 && test.length > 0) {
+                const indexTest = index + "::" + test;
+                window.changedTests.add(indexTest);
+            }
+        });
+
+        $(window).on('beforeunload', function () {
+            if (window.changedTests.size > 0) {
+                return 'Dialog text here';
+            }
+        });
+
+        autosize($('.test-explanation textarea'));
+
+        function showTestCaseMarker($input, tp, clazz, end) {
+            let top = 1E20;
+            let left = 1E20;
+            let problem = $input.closest(".problemindexholder");
+            $input.find("." + clazz).css("background-color", "#FFFDE7").each(function() {
+                top = Math.min(top, $(this).offset().top);
+                left = Math.min(left, $(this).offset().left);
+            });
+            let testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            if (testCaseMarker.length === 0) {
+                const html = "<div class=\"testCaseMarker testCaseMarker_" + tp + "_" + end + " notice\"></div>";
+                problem.append($(html));
+                testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            }
+            if (testCaseMarker) {
+                testCaseMarker.show()
+                    .offset({top, left: left - 20})
+                    .text(end);
+            }
+        }
+
+        $(".test-example-line").hover(function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        showTestCaseMarker($(this).closest(".sample-test").find(".input"), "input", clazz, end);
+                        showTestCaseMarker($(this).closest(".sample-test").find(".output"), "output", clazz, end);
+                    }
+                }
+            });
+        }, function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        $("." + clazz).css("background-color", "");
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_input_" + end).hide();
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_output_" + end).hide();
+                    }
+                }
+            });
+        });
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="B" data-uuid="ps_a84e2535024186860bb8b64bd1ca6cea4a641c08">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">B. Fibo UAI, TREM, SO!</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>O pessoal das Minas de Minas resolveu brincar com a famosa sequência de Fibonacci. Mas, como um bom mineiro não perde a chance de deixar tudo com a sua marca registrada, nasceu a sequência Fibo UAI, TREM SO!.</p><p>Funciona assim: a gente começa como na sequência de Fibonacci tradicional, com 1, 1, e cada novo número é a soma dos dois anteriores. Até aí, nenhuma novidade. O detalhe mineiro aparece quando o número cresce tanto que passa a ter mais dígitos do que o número anterior. Nesse momento, em vez de escrever o número, a gente solta uma palavra bem mineira, seguindo este ciclo:</p><p>UAI $$$\rightarrow$$$ TREM $$$\rightarrow$$$ SO $$$\rightarrow$$$ UAI $$$\rightarrow$$$ TREM $$$\rightarrow$$$ SO $$$\rightarrow \cdots$$$</p><p>Ou seja: sempre que aumentar o número de dígitos, em vez do número aparece uma dessas palavrinhas, na ordem indicada, repetindo para sempre.</p><p>Só que tem outro detalhe: quando a palavra aparece pela primeira vez, ela não vale a soma de Fibonacci. Ela passa a valer um número fixo especial:</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada contém um único inteiro $$$N$$$ $$$(2 \leq N \leq 10^3)$$$, indicando a quantidade de termos a imprimir.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Os $$$N$$$ primeiros &quot;termos&quot; da sequência, separados por um espaço.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="7
+">
+<div class="test-example-line test-example-line-even test-example-line-0">7</div></pre></div><div class="output"><div class="title">Output</div><pre>
+1 1 2 3 5 8 UAI
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="17
+">
+<div class="test-example-line test-example-line-even test-example-line-0">17</div></pre></div><div class="output"><div class="title">Output</div><pre>
+1 1 2 3 5 8 UAI 18 28 46 74 TREM 174 274 448 722 SO
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="C" data-uuid="ps_eec302e468585c2f8a6273cb2f99090b1ccf1bf5">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">C. Corrida do Pão de Queijo</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Durante o feriado de Tiradentes, Luana, estudante de Ciência da Computação, decidiu organizar uma competição inusitada: a <span class="tex-font-style-it">Corrida do Pão de Queijo</span>!</p><p>Nessa corrida, as competidoras são as capivaras, conhecidas por sua habilidade incomparável em mastigar sem parar. Mas ao contrário de uma corrida comum, aqui elas participam como uma grande equipe: o objetivo não é ver qual delas come mais rápido, e sim alcançar juntas a meta de devorar pelo menos $$$G$$$ pães de queijo no menor tempo possível. </p><center> <img class="tex-graphics" src="https://espresso.codeforces.com/17ea1d5d91767c205b72a416e37c52adfab13aaa.png" style="max-width: 100.0%;max-height: 100.0%;" /> </center><p>Cada capivara possui seu próprio ritmo. A capivara $$$i$$$ precisa de exatamente $$$C_i$$$ minutos para terminar um pão de queijo, e assim que acaba um, começa outro imediatamente, sem descanso. </p><p>O problema é que, com tantas capivaras mastigando em ritmos diferentes, ficou difícil prever em quanto tempo a equipe alcançará a meta. Por isso, elas precisam de você: escreva um programa que calcule o menor tempo inteiro $$$T$$$ (em minutos) necessário para que, somando os esforços de todas, elas consigam comer pelo menos $$$G$$$ pães de queijo. </p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém um inteiro $$$N$$$ ($$$1 \leq N \leq 10^5$$$), o número de capivaras competidoras. </p><p>A segunda linha contém um inteiro $$$G$$$ ($$$1 \leq G \leq 10^{9}$$$), a quantidade total de pães de queijo que precisa ser comida. </p><p>A terceira linha contém $$$N$$$ inteiros $$$C_i$$$ ($$$1 \leq C_i \leq 10^9$$$), onde cada valor representa o tempo em minutos que a capivara $$$i$$$ leva para comer um pão de queijo.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro representando o menor tempo $$$T$$$ (em minutos) necessário para comer pelo menos $$$G$$$ pães de queijo.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="3
+20
+3 2 5
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3</div><div class="test-example-line test-example-line-even test-example-line-0">20</div><div class="test-example-line test-example-line-even test-example-line-0">3 2 5</div></pre></div><div class="output"><div class="title">Output</div><pre>
+20
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="D" data-uuid="ps_5988769960e4ae79fb26b6c20c82cb62dc3fd626">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">D. Bandeja de Pão de Queijos</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Em Minas Gerais, o pão de queijo não pode faltar. Dona Maria, uma quitandeira de mão cheia da cidade de Uberaba, sabe fazer pão de queijo como ninguém. Todos os dias, ela recebe pedidos de diversos clientes, cada um solicitando uma quantidade diferente de pães de queijo.</p><p>Para atender a todos os clientes e otimizar a produção, Dona Maria sempre organiza os pães de queijo em fôrmas com exatamente seis unidades, para levá-los ao forno. Antes de começar a produção, ela precisa saber a quantidade mínima de fôrmas completas que deve montar para conseguir entregar todos os pedidos. Ela também precisa saber quantos pães de queijo sobrarão, depois de montar todas as bandejas das entregas. Ajude Dona Maria a calcular essas quantidades para que ela possa atender seus clientes com eficiência.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha de entrada contém um único inteiro $$$N$$$ ($$$1 \leq N \leq 10^5$$$), que representa a quantidade de clientes. A próxima linha possui exatamente $$$N$$$ valores inteiros ($$$1 \leq a_i \leq 10^4 $$$) separados por um espaço, onde o $$$i$$$-ésimo valor representa a quantidade de pães de queijo pedido pelo cliente $$$i$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>A saída é composta por uma única linha, com dois valores inteiros $$$F$$$ e $$$P$$$, separados por um espaço em branco, sendo $$$F$$$ o número mínimo de formas completas que serão assadas e $$$P$$$ o número de pães que sobrarão.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="1
+10
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1</div><div class="test-example-line test-example-line-even test-example-line-0">10</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2 2
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="2
+10 10
+">
+<div class="test-example-line test-example-line-even test-example-line-0">2</div><div class="test-example-line test-example-line-even test-example-line-0">10 10</div></pre></div><div class="output"><div class="title">Output</div><pre>
+4 4
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="10
+1 2 3 4 5 6 7 8 9 10
+">
+<div class="test-example-line test-example-line-even test-example-line-0">10</div><div class="test-example-line test-example-line-even test-example-line-0">1 2 3 4 5 6 7 8 9 10</div></pre></div><div class="output"><div class="title">Output</div><pre>
+10 5
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="E" data-uuid="ps_44ff639da5a0d68ba487475529fc6cbdeb5d1f65">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">E. A nova geração de Minas</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>As programadoras de Minas, motivadas em incentivar novas gerações de meninas a desenvolverem suas habilidades, propuseram um jogo de contagem para treinar raciocínio matemático e pensamento algorítmico.</p><p>O desafio é o seguinte: dados três inteiros $$$I$$$, $$$F$$$ e $$$P$$$, com $$$I \leq F$$$, considere a sequência de inteiros de $$$I$$$ até $$$F$$$. Em seguida, remova todos os números que sejam divisíveis por qualquer um dos primeiros $$$P$$$ números primos (começando em 2). Note que, nesse processo, tanto os próprios primos entre os primeiros $$$P$$$ quanto todos os seus múltiplos são eliminados. Se $$$P=0$$$, nenhum número é removido.</p><p>Após essa filtragem, deve-se calcular e imprimir a soma dos números que permaneceram na sequência.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada consiste em uma única linha contendo três inteiros separados por um espaço em branco: $$$I$$$ ($$$1 \leq I \leq 10^5$$$), $$$F$$$ ($$$I \leq F \leq 10^5$$$) e $$$P$$$ ($$$0 \leq P \leq 100$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>A saída contém um único inteiro representando a soma dos elementos que permaneceram na sequência após as remoções.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="1 20 2
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1 20 2</div></pre></div><div class="output"><div class="title">Output</div><pre>
+73
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="1 20 3
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1 20 3</div></pre></div><div class="output"><div class="title">Output</div><pre>
+68
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="1 20 0
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1 20 0</div></pre></div><div class="output"><div class="title">Output</div><pre>
+210
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="F" data-uuid="ps_c35f97f862fd0161aad9ea59c05b610ab27af783">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">F. Café da Tarde</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Ariel está programando sua primeira viagem a Minas Gerais e não quer deixar de aproveitar um de nossos maiores patrimônios: a culinária! Ela ouviu falar muito bem do restaurante Monte de Minas e separou $$$T$$$ minutos de sua viagem para passar no restaurante, provando alguns de nossos $$$N$$$ melhores pratos e sobremesas. Como Ariel é ótima em fazer projeções, ela sabe que conseguirá comer no máximo $$$G$$$ gramas durante seu tempo no restaurante. Ela então se encontra em um dilema terrível: qual a maior quantidade de pratos diferentes que nossa viajante consegue comer? O Monte de Minas é amplamente conhecido por seu cardápio online, que informa, para cada prato $$$i$$$, o tempo $$$t_i$$$ (em minutos) que ele precisa para ser consumido e seu peso $$$p_i$$$ (em gramas).</p><p>Ajude Ariel a aproveitar o que temos de melhor!</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém os inteiros $$$N$$$ ($$$1 \leq N \leq 100$$$), $$$T$$$ ($$$1 \leq T \leq 100$$$), e $$$G$$$ ($$$1 \leq G \leq 1000$$$). Em seguida temos $$$N$$$ linhas. Na $$$i$$$-ésima dessas linhas, encontram-se dois inteiros $$$t_i$$$ ($$$1 \leq t_i \leq T$$$) e $$$p_i$$$ ($$$1 \leq p_i \leq G$$$), que representam o tempo de consumo e o peso do prato $$$i$$$, respectivamente.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro $$$R$$$, que deve ser igual ao maior número de pratos diferentes que Ariel consegue provar no restaurante.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="3 5 5
+3 2
+2 4
+1 1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">3 5 5</div><div class="test-example-line test-example-line-even test-example-line-0">3 2</div><div class="test-example-line test-example-line-even test-example-line-0">2 4</div><div class="test-example-line test-example-line-even test-example-line-0">1 1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="5 10 100
+2 50
+8 10
+3 30
+5 20
+6 15
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5 10 100</div><div class="test-example-line test-example-line-even test-example-line-0">2 50</div><div class="test-example-line test-example-line-even test-example-line-0">8 10</div><div class="test-example-line test-example-line-even test-example-line-0">3 30</div><div class="test-example-line test-example-line-even test-example-line-0">5 20</div><div class="test-example-line test-example-line-even test-example-line-0">6 15</div></pre></div><div class="output"><div class="title">Output</div><pre>
+3
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="G" data-uuid="ps_ce36ac7580092abf72948138355464efaacb01f9">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">G. Jogo do prefixo</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Alice e Beto inventaram um jogo com a lousa de sua sala de aula. Para começar, escrevem na lousa uma palavra com $$$N$$$ letras minúsculas e para cada letra também se escreve um inteiro positivo ou negativo para indicar a pontuação de cada uma das letras.</p><p>O jogo é jogado em turnos alternados e Alice começa. A cada turno, um jogador pode escolher apagar de $$$1$$$ até $$$K$$$ letras do começo da palavra, ganhando a soma dos pontos dessas letras, porém só é permitido fazer isso se apagar todas as letras ou se a palavra restante for prefixo da palavra anterior à jogada.</p><p>Por exemplo, se a palavra for &quot;uaiuai&quot;, pode se apagar as primeiras 3 letras já que &quot;uai&quot; é um prefixo de &quot;uaiuai&quot;. O jogo acaba quando não há mais jogadas possíveis. Ao final do jogo, Alice e Beto somam as pontuações das letras que cada um apagou e quem tiver mais pontos ganha a partida.</p><p>Alice e Beto querem sua ajuda para calcular quantos pontos cada um vai obter se os dois jogarem esse jogo de maneira ótima tentando maximizar seus próprios pontos.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém um inteiro $$$N$$$ ($$$1 \leq N \leq 10^5$$$), o número de letras, seguido de um inteiro $$$K$$$ ($$$1 \leq K \leq N$$$), o número de letras máximo que se pode apagar por jogada.</p><p> A segunda linha contém uma palavra de $$$N$$$ letras minúsculas que indica as letras iniciais na lousa antes do jogo começar.</p><p> A terceira linha comtém $$$N$$$ inteiros $$$P_i$$$ ($$$-1000 \leq C_i \leq 1000$$$) indicando a pontuação de cada uma das $$$N$$$ letras, em ordem.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima dois inteiros, separados por espaço, indicando respectivamente o número de pontos de Alice e Beto se jogarem o jogo de maneira ótima.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="12 2
+uaiuaiuaiuai
+1 2 3 4 5 6 7 8 9 10 11 12
+">
+<div class="test-example-line test-example-line-even test-example-line-0">12 2</div><div class="test-example-line test-example-line-even test-example-line-0">uaiuaiuaiuai</div><div class="test-example-line test-example-line-even test-example-line-0">1 2 3 4 5 6 7 8 9 10 11 12</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0 0
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="12 3
+uaiuaiuaiuai
+1 2 3 4 5 6 7 8 9 10 11 12
+">
+<div class="test-example-line test-example-line-even test-example-line-0">12 3</div><div class="test-example-line test-example-line-even test-example-line-0">uaiuaiuaiuai</div><div class="test-example-line test-example-line-even test-example-line-0">1 2 3 4 5 6 7 8 9 10 11 12</div></pre></div><div class="output"><div class="title">Output</div><pre>
+30 48
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="12 6
+uaiuaiuaiuai
+1 2 3 4 5 6 7 8 9 10 11 12
+">
+<div class="test-example-line test-example-line-even test-example-line-0">12 6</div><div class="test-example-line test-example-line-even test-example-line-0">uaiuaiuaiuai</div><div class="test-example-line test-example-line-even test-example-line-0">1 2 3 4 5 6 7 8 9 10 11 12</div></pre></div><div class="output"><div class="title">Output</div><pre>
+39 39
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="10 10
+tremsotrem
+1 1 1 1 1 1 -1 -1 -1 -1
+">
+<div class="test-example-line test-example-line-even test-example-line-0">10 10</div><div class="test-example-line test-example-line-even test-example-line-0">tremsotrem</div><div class="test-example-line test-example-line-even test-example-line-0">1 1 1 1 1 1 -1 -1 -1 -1</div></pre></div><div class="output"><div class="title">Output</div><pre>
+6 -4
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="H" data-uuid="ps_04f5a465daf2005dde4bdcdb655b930feafb1746">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">H. Mineiridade de um texto</div><div class="time-limit"><div class="property-title">time limit per test</div>0.25 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Durante o período de férias de julho, Jéssica, estudante do segundo período do curso de Sistemas de Informação na Universidade do Mineiro, decidiu se dedicar a um desafio divertido: medir a &quot;mineiridade&quot; de textos escritos em português.</p><p>A &quot;mineiridade&quot; é definida como a soma da pontuação das palavras presentes em um texto, de acordo com um vocabulário típico de Minas Gerais. Cada palavra desse vocabulário possui um valor associado, que representa o quanto ela contribui para a identidade mineira do texto para cada uma de suas ocorrências. </p><p>No entanto, se uma palavra do texto analisado não estiver presente no vocabulário, ela deve ser considerada como possuindo valor igual a zero, ou seja, não influencia a pontuação final.</p><p>Como a quantidade de palavras em um texto pode ser grande, e como o vocabulário mineiro é extenso e variado, Jéssica percebeu que precisava de um programa eficiente para automatizar esse cálculo. Sua tarefa é ajudar Jéssica a implementar esse programa que calcule, de maneira correta e eficiente, a mineiridade de um texto a partir do vocabulário fornecido.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A entrada do programa é composta por três partes. A primeira linha contém um inteiro $$$N$$$ ($$$1 \le N \le 10000$$$), que indica a quantidade de palavras presentes no vocabulário mineiro. Em seguida, são fornecidas $$$N$$$ linhas, cada uma contendo uma palavra escrita em letras minúsculas, (com no máximo 20 caracteres) e um número inteiro $$$P$$$ ($$$0 \le P \le 10000$$$), que representa a pontuação associada a essa palavra para o cálculo da mineiridade do texto. </p><p>Finalmente, o texto a ser avaliado é lido. Este texto possui tamanho máximo de 10000 palavras (com no máximo 20 caracteres cada) e a sua leitura deve ser encerrada quando um ponto final ($$$.$$$) for lido, simbolizando o fim da entrada. Vale destacar que o texto já passou por um processamento inicial, que converteu todas as letras para minúsculas e removeu todos os caracteres especiais (com exceção do ponto final ao fim do texto).</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um inteiro, simbolizando a pontuação da mineiridade do texto lido.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="5
+uai 20
+nuuh 22
+trem 35
+bao 15
+dimais 7
+nuuh mas ta frio dimais da conta ate pra quem ta acostumado com frio dimais .
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5</div><div class="test-example-line test-example-line-even test-example-line-0">uai 20</div><div class="test-example-line test-example-line-even test-example-line-0">nuuh 22</div><div class="test-example-line test-example-line-even test-example-line-0">trem 35</div><div class="test-example-line test-example-line-even test-example-line-0">bao 15</div><div class="test-example-line test-example-line-even test-example-line-0">dimais 7</div><div class="test-example-line test-example-line-even test-example-line-0">nuuh mas ta frio dimais da conta ate pra quem ta acostumado com frio dimais .</div></pre></div><div class="output"><div class="title">Output</div><pre>
+36
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="7
+nooh 10000
+arreda 3000
+cafezin 75000
+ce 500
+uai 4500
+soh 20000
+paia 34000
+nossa voce pode ate gostar de um cafezinho no tempo frio mas se estiver em minas gerais voce precisa de um pao de queijo e um bolo de fuba para acompanhar tambem .
+">
+<div class="test-example-line test-example-line-even test-example-line-0">7</div><div class="test-example-line test-example-line-even test-example-line-0">nooh 10000</div><div class="test-example-line test-example-line-even test-example-line-0">arreda 3000</div><div class="test-example-line test-example-line-even test-example-line-0">cafezin 75000</div><div class="test-example-line test-example-line-even test-example-line-0">ce 500</div><div class="test-example-line test-example-line-even test-example-line-0">uai 4500</div><div class="test-example-line test-example-line-even test-example-line-0">soh 20000</div><div class="test-example-line test-example-line-even test-example-line-0">paia 34000</div><div class="test-example-line test-example-line-even test-example-line-0">nossa voce pode ate gostar de um cafezinho no tempo frio mas se estiver em minas gerais voce precisa de um pao de queijo e um bolo de fuba para acompanhar tambem .</div></pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="I" data-uuid="ps_3a3639995c9ea43ecd5a8d82d9664ff8352f3d1f">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">I. Princesa Nikita</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>A princesa das capivaras e futura soberana dos corpos d'água de Minas – Nikita I – cansou de ser mantida como refém pela feiticeira malvada e decidiu escapar por conta própria de seu cativeiro! O covil da feiticeira onde se encontra Nikita I tem $$$N^2$$$ quartos dispostos em um formato retangular $$$N \times N$$$, sendo que há corredores ligando um quarto aos quartos imediatamente acima, abaixo, à esquerda, e à direta dele. Como nossa heróina está lidando com uma mestre da mágia profunda, cada um dos quartos tem uma maldição que impede que ela saia do quarto, mas não impede que ela entre. Felizmente para Nikita I, a cada $$$t_{i,j}$$$ minutos, o feitiço no quarto $$$i,j$$$ enfraquece e ela consegue sair dele. Dada a descrição do covil e os períodos de enfraquecimento do feitiço em cada quarto, quanto tempo Nikita I precisa para fugir de sua prisão? Considere que Nikita I sempre começa no quarto $$$1,1$$$ e que, assim que ela chegar no quarto $$$N,N$$$, ela escapa. Além disso, considere que todos os quartos começam com o feitiço enfraquecido e que o tempo de travessia entre um quarto e outro é de um minuto.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém um único inteiro $$$N$$$ ($$$2 \leq N \leq 500$$$). Em seguida temos $$$N$$$ linhas, cada uma com $$$N$$$ inteiros. O $$$j$$$-ésimo inteiro da $$$i$$$-ésima linha representa o tempo $$$t_{i,j}$$$ ($$$2 \leq t_{i,j} \leq 10^6$$$) respectivamente.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um único inteiro $$$T$$$, que representa o minuto no qual Nikita escapa do covíl.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+3
+2 15 10
+2 50 8
+2 50 2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+25
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="J" data-uuid="ps_2516d08ba327c2567c425dfb940fb6e5b4540a14">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">J. Distâncias em Minas</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>João é um turista que está explorando Minas Gerais e deseja conhecer várias cidades históricas, como Belo Horizonte, Ouro Preto, Tiradentes e Diamantina. Durante a viagem, ele anotou a distância percorrida em quilômetros a cada dia, já que adora registrar suas aventuras.</p><p>Agora, João quer calcular a distância total percorrida para contar aos amigos o quanto rodou pelas estradas mineiras.</p><p>Escreva um programa que, dado o número de dias da viagem e as distâncias percorridas em cada um deles, calcule a distância total. Além disso, João gostaria de saber se conseguiu percorrer mais de 500 km no total — nesse caso, ele vai considerar que fez uma &quot;grande viagem&quot;!</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém um número inteiro $$$N$$$ ($$$1 \leq N \leq 100$$$), representando a quantidade de dias da viagem. Cada uma das próximas $$$N$$$ linhas contém um número inteiro, que representa a distância percorrida em cada dia (em quilômetros).</p></div><div class="output-specification"><div class="section-title">Output</div><p> Seu programa deve imprimir duas linhas: Na primeira linha, um número inteiro representando a distância total percorrida durante a viagem e, na linha seguinte, a mensagem &quot;Grande viagem&quot; se o total for maior que 500 km, ou &quot;Viagem curta&quot; caso contrário.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="5
+100
+120
+80
+50
+60
+">
+<div class="test-example-line test-example-line-even test-example-line-0">5</div><div class="test-example-line test-example-line-even test-example-line-0">100</div><div class="test-example-line test-example-line-even test-example-line-0">120</div><div class="test-example-line test-example-line-even test-example-line-0">80</div><div class="test-example-line test-example-line-even test-example-line-0">50</div><div class="test-example-line test-example-line-even test-example-line-0">60</div></pre></div><div class="output"><div class="title">Output</div><pre>
+410
+Viagem curta
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="4
+200
+150
+100
+70
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div><div class="test-example-line test-example-line-even test-example-line-0">200</div><div class="test-example-line test-example-line-even test-example-line-0">150</div><div class="test-example-line test-example-line-even test-example-line-0">100</div><div class="test-example-line test-example-line-even test-example-line-0">70</div></pre></div><div class="output"><div class="title">Output</div><pre>
+520
+Grande viagem
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 1em;"
+        >
+
+
+<div class="problemindexholder" problemindex="K" data-uuid="ps_29e9696f301aebb8c4947066ce30546a16dc253c">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">K. O Trem de Minas</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Em Minas Gerais, o trem é muito mais que um meio de transporte: ele cruza montanhas, corta cidades históricas e carrega histórias de trabalhadores, estudantes e famílias inteiras.</p><p>Miguel é responsável por anotar com quantos passageiros o trem saiu da cidade de origem. Infelizmente, Miguel esqueceu de recolher essa informação. Por outro lado, felizmente o maquinista sempre mantém registros da movimentação dos passageiros nas estações. Esses dados serão úteis para recuperar parte dessa informação.</p><p>Após sair da cidade de origem, o trem passa por $$$N$$$ estações e depois para em uma cidade final. Quando o trem para na $$$i$$$-ésima estação, primeiro $$$a_i$$$ passageiros descem do trem e logo após $$$b_i$$$ passageiros embarcam no trem para seguir viagem. O maquinista possui o registro desses números para as $$$N$$$ estações na ordem que o trem passa por elas, porém não sabe quantas pessoas entraram inicialmente na cidade de origem e nem quantas pessoas desembarcaram na cidade final.</p><p>Miguel pediu sua ajuda para descobrir o menor número possível de pessoas que entraram no trem na cidade de origem sabendo apenas dos dados anotados pelo maquinista. Por exemplo, se na primeira estação descem 10 pessoas, então já é possível deduzir que no mínimo 10 pessoas entraram no trem na cidade de origem.</p></div><div class="input-specification"><div class="section-title">Input</div><p>A primeira linha contém um inteiro $$$N$$$ ($$$1 \leq N \leq 100$$$), representando o número de estações de trem. Em seguida, são dadas $$$N$$$ linhas, cada uma contendo dois inteiros $$$a_i$$$ e $$$b_i$$$ ($$$0 \leq a_i, b_i \leq 100$$$) que representam respectivamente o número de passageiros que desceram do trem na estação e o número de passageiros que subiram no trem na estação. As estações são dadas na ordem que o trem passa por elas.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Imprima um inteiro indicando o número mínimo de passageiros que entraram no trem na cidade de origem para que seja possível os dados que o maquinista anotou.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre data-content="1
+10 5
+">
+<div class="test-example-line test-example-line-even test-example-line-0">1</div><div class="test-example-line test-example-line-even test-example-line-0">10 5</div></pre></div><div class="output"><div class="title">Output</div><pre>
+10
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="2
+10 5
+15 0
+">
+<div class="test-example-line test-example-line-even test-example-line-0">2</div><div class="test-example-line test-example-line-even test-example-line-0">10 5</div><div class="test-example-line test-example-line-even test-example-line-0">15 0</div></pre></div><div class="output"><div class="title">Output</div><pre>
+20
+</pre></div><div class="input"><div class="title">Input</div><pre data-content="4
+1 3
+2 3
+2 1
+4 0
+">
+<div class="test-example-line test-example-line-even test-example-line-0">4</div><div class="test-example-line test-example-line-even test-example-line-0">1 3</div><div class="test-example-line test-example-line-even test-example-line-0">2 3</div><div class="test-example-line test-example-line-even test-example-line-0">2 1</div><div class="test-example-line test-example-line-even test-example-line-0">4 0</div></pre></div><div class="output"><div class="title">Output</div><pre>
+2
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div><a href="https://codeforces.com/">Codeforces</a> (c) Copyright 2010-2026 Mike Mirzayanov</div>
+        <div>The only programming contests Web 2.0 platform</div>
+
+    </div>
+
+</div>
+</div>
+    <script type="application/javascript">
+        if ('serviceWorker' in navigator && 'fetch' in window && 'caches' in window) {
+            navigator.serviceWorker.register('/service-worker-62777.js')
+                .then(function (registration) {
+                    console.log('Service worker registered: ', registration);
+                })
+                .catch(function (error) {
+                    console.log('Registration failed: ', error);
+                });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71cdf357efe6348',t:'MTc5ODU4OTk1NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71cdf357efe6348',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,1404 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-743380-5"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-743380-5');
+        </script>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="X-Csrf-Token" content="71a79325aae459cee945108daf222a91"/>
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=0.01"/>
+    <meta name="robots" content="noai">
+    <meta name="robots" content="noimageai">
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery-1.8.3.js"></script>
+    <script type="application/javascript">
+        window.locale = "en";
+        window.standaloneContest = false;
+        function adjustViewport() {
+            var screenWidthPx = Math.min($(window).width(), window.screen.width);
+            var siteWidthPx = 1100; // min width of site
+            var ratio = Math.min(screenWidthPx / siteWidthPx, 1.0);
+            var viewport = "width=device-width, initial-scale=" + ratio;
+            $('#viewport').attr('content', viewport);
+            var style = $('<style>html * { max-height: 1000000px; }</style>');
+            $('html > head').append(style);
+        }
+
+        if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {
+            adjustViewport();
+        }
+
+        /* Protection against trailing dot in domain. */
+        let hostLength = window.location.host.length;
+        if (hostLength > 1 && window.location.host[hostLength - 1] === '.') {
+            window.location = window.location.protocol + "//" + window.location.host.substring(0, hostLength - 1);
+        }
+    </script>
+
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="-1">
+    <meta http-equiv="profileName" content="n2">
+    <meta name="google-site-verification" content="OTd2dN5x4nS4OPknPI9JFg36fKxjqY0i1PSfFPv_J90"/>
+    <meta property="fb:admins" content="100001352546622" />
+    <meta property="og:image" content="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="1024" />
+        <meta property="og:image:alt" content="Codeforces" />
+    <link rel="image_src" href="https://codeforces.com/codeforces.org/s/62777/images/ny-codeforces-telegram-square-1024x1024.png" />
+    <meta property="og:title" content="Problems - Codeforces"/>
+    <meta property="og:description" content=""/>
+    
+    <meta property="og:site_name" content="Codeforces"/>
+    
+    
+    
+    
+    
+    
+    <meta name="utc_offset" content="+03:00"/>
+    <meta name="verify-reformal" content="f56f99fd7e087fb6ccb48ef2" />
+    <title>Problems - Codeforces</title>
+        <meta name="description" content="Codeforces. Programming competitions and contests, programming community" />
+        <meta name="keywords" content="programming algorithm contest competition informatics olympiads c++ java graphs vkcup" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/font-awesome.min.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/line-awesome.min.css" type="text/css" charset="utf-8" />
+
+        <link rel="preconnect" href="https://challenges.cloudflare.com">
+        <link rel="dns-prefetch" href="https://challenges.cloudflare.com">
+        <style type="text/css">@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
+        <style type="text/css">@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+
+
+    <link rel="apple-touch-icon" sizes="57x57" href="//codeforces.com/codeforces.org/s/62777/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="//codeforces.com/codeforces.org/s/62777/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="//codeforces.com/codeforces.org/s/62777/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="//codeforces.com/codeforces.org/s/62777/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="//codeforces.com/codeforces.org/s/62777/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="//codeforces.com/codeforces.org/s/62777/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="//codeforces.com/codeforces.org/s/62777/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="//codeforces.com/codeforces.org/s/62777/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="//codeforces.com/codeforces.org/s/62777/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="//codeforces.com/codeforces.org/s/62777/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="//codeforces.com/codeforces.org/s/62777/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="//codeforces.com/codeforces.org/s/62777/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="//codeforces.com/codeforces.org/s/62777/favicon-16x16.png">
+    <link rel="manifest" href="https://codeforces.com/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="//codeforces.com/codeforces.org/s/62777/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--CombineResourcesFilter-->
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/prettify.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/clear.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/ttypography.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/problem-statement.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/second-level-menu.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/roundbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/datatable.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/table-form.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/topic.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.jgrowl.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/facebox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.wysiwyg.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.autocomplete.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/codeforces.datepick.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/colorbox.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/jquery.drafts.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/community.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/css/sidebar-menu.css" type="text/css" charset="utf-8" />
+
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+    });
+    MathJax.Hub.Register.StartupHook("End", function () {
+        Codeforces.runMathJaxListeners();
+    });
+    </script>
+    <script type="text/javascript" async
+            src="https://codeforces.com/mathjax.codeforces.org/MathJax.js?config=TeX-AMS_HTML-full"
+    >
+    </script>
+    <!-- /MathJax -->
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/prettify/prettify.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/moment-with-locales.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/pushstream.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.easing.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.lavalamp.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.jgrowl.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.swipe.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.hotkeys.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/facebox.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.wysiwyg.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.colorpicker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.table.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.image.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/controls/wysiwyg.link.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.autocomplete.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.datepick.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ie6blocker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.ba-bbq.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/jquery.drafts.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/clipboard.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/autosize.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/sjcl.js"></script>
+    <script type="text/javascript" src="https://codeforces.com/scripts/8671d519788e502f1c71b05be3fffff8/en/codeforces-options.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/codeforces.js?v=20261216"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/EventCatcher.js?v=20160131"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/preparedVerdictFormats-en.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/confetti.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/js/purify.min.js"></script>
+    <!--/CombineResourcesFilter-->
+
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/skins/markitup/style.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/style.css" type="text/css" charset="utf-8" />
+
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/jquery.markitup.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/62777/markitup/sets/markdown/set.js"></script>
+
+    <!--[if IE]>
+    <style>
+        #sidebar {
+            padding-left: 1em;
+            margin: 1em 1em 1em 0;
+        }
+    </style>
+    <![endif]-->
+
+
+
+
+</head>
+<body class=" "><span style='display:none;' class='csrf-token' data-csrf='71a79325aae459cee945108daf222a91'>&nbsp;</span>
+
+<!-- .notificationTextCleaner used in Codeforces.showAnnouncements() -->
+<div class="notificationTextCleaner" style="font-size: 0"></div>
+<div class="button-up" style="display: none; opacity: 0.7; width: 50px; height:100%; position: fixed; left: 0; top: 0; cursor: pointer; text-align: center; line-height: 35px; color: #d3dbe4; font-weight: bold; font-size: 3.0rem;"><i class="icon-circle-arrow-up"></i></div>
+<div class="verdictPrototypeDiv" style="display: none;"></div>
+
+<!-- Codeforces JavaScripts. -->
+<script type="text/javascript">
+    String.prototype.hashCode = function() {
+        var hash = 0, i, chr;
+        if (this.length === 0) return hash;
+        for (i = 0; i < this.length; i++) {
+            chr   = this.charCodeAt(i);
+            hash  = ((hash << 5) - hash) + chr;
+            hash |= 0; // Convert to 32bit integer
+        }
+        return hash;
+    };
+
+    var queryMobile = Codeforces.queryString.mobile;
+    if (queryMobile === "true" || queryMobile === "false") {
+        Codeforces.putToStorage("useMobile", queryMobile === "true");
+    } else {
+        var useMobile = Codeforces.getFromStorage("useMobile");
+        if (useMobile === true || useMobile === false) {
+            if (useMobile != false) {
+                Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", useMobile));
+            }
+        }
+    }
+</script>
+
+<script type="text/javascript">
+    if (window.parent.frames.length > 0) {
+        window.stop();
+    }
+</script>
+
+
+
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+    (function () {
+        jQuery.expr[':'].containsCI = function(elem, index, match) {
+            return !match || !match.length || match.length < 4 || !match[3] || (
+                    elem.textContent || elem.innerText || jQuery(elem).text() || ''
+            ).toLowerCase().indexOf(match[3].toLowerCase()) >= 0;
+        }
+    }(jQuery));
+
+    $.ajaxPrefilter(function(options, originalOptions, xhr) {
+        var csrf = Codeforces.getCsrfToken();
+
+        if (csrf) {
+            var data = originalOptions.data;
+            if (originalOptions.data !== undefined) {
+                if (Object.prototype.toString.call(originalOptions.data) === '[object String]') {
+                    data = $.deparam(originalOptions.data);
+                }
+            } else {
+                data = {};
+            }
+            options.data = $.param($.extend(data, { csrf_token: csrf }));
+        }
+    });
+
+    window.getCodeforcesServerTime = function(callback) {
+        $.post("/data/time", {}, callback, "json");
+    }
+
+    window.updateTypography = function () {
+        $("div.ttypography code").addClass("tt");
+        $("div.ttypography pre>code").addClass("prettyprint").removeClass("tt");
+        $("div.ttypography table").addClass("bordertable");
+        prettyPrint();
+    }
+
+    $.ajaxSetup({ scriptCharset: "utf-8" ,contentType: "application/x-www-form-urlencoded; charset=UTF-8", headers: {
+        'X-Csrf-Token': Codeforces.getCsrfToken()
+    }, beforeSend: function(jqXHR, settings) {
+        const url = new URL(settings.url, window.location.href);
+        const urlHref = url.href;
+        url.searchParams.set('rv', Math.random().toString(36).substr(2, 9)); // Generate a random value
+        settings.url = url.href;
+    }});
+
+    window.updateTypography();
+    Codeforces.signForms();
+    Codeforces.applyDatatableJs("Hold Ctrl+Alt and click to hide column. Also, you can drag&drop columns to reorder them.");
+
+    setTimeout(function() {
+        $(".second-level-menu-list").lavaLamp({
+            fx: "backout",
+            speed: 700
+        });
+    }, 100);
+
+
+    Codeforces.countdown();
+    $("a[rel='photobox']").colorbox();
+
+
+    function showAnnouncements(json) {
+        if (json.t === "a") {
+            setTimeout(function() {
+               Codeforces.showAnnouncements(json.d, "en");
+            }, Math.random() * 500);
+        }
+    }
+
+    function showEventCatcherUserMessage(json) {
+        if (json.t === "s") {
+            var points = json.d[5];
+            var passedTestCount = json.d[7];
+            var judgedTestCount = json.d[8];
+            var verdict = preparedVerdictFormats[json.d[12]];
+            var verdictPrototypeDiv = $(".verdictPrototypeDiv");
+            verdictPrototypeDiv.html(verdict);
+            if (judgedTestCount != null && judgedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-judged").text(judgedTestCount);
+            }
+            if (passedTestCount != null && passedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-passed").text(passedTestCount);
+            }
+            if (points != null && points != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-points").text(points);
+            }
+            Codeforces.showMessage(verdictPrototypeDiv.text());
+        }
+    }
+
+    $(".clickable-title").each(function() {
+        var title = $(this).attr("data-title");
+        if (title) {
+            var tmp = document.createElement("DIV");
+            tmp.innerHTML = title;
+            $(this).attr("title", tmp.textContent || tmp.innerText || "");
+        }
+    });
+
+    $(".clickable-title").click(function() {
+        const title = $(this).attr("data-title");
+        const clazz = $(this).attr("data-clazz");
+        const props = {};
+        if (typeof (clazz) !== 'undefined') {
+            props['clazz'] = clazz;
+        }
+        if (title) {
+            Codeforces.alert(title, null, null, props);
+        } else {
+            Codeforces.alert($(this).attr("title"), null, null, props);
+        }
+    }).css("position", "relative").css("bottom", "3px");
+
+        Codeforces.showDelayedMessage();
+
+    Codeforces.reformatTimes();
+
+    //Codeforces.initializePubSub();
+    if (window.codeforcesOptions.subscribeServerUrl) {
+        window.eventCatcher = new EventCatcher(
+            window.codeforcesOptions.subscribeServerUrl,
+            [
+                Codeforces.getGlobalChannel(),
+                Codeforces.getUserChannel(),
+                Codeforces.getUserShowMessageChannel(),
+                Codeforces.getContestChannel(),
+                Codeforces.getParticipantChannel(),
+                Codeforces.getTalkChannel()
+            ]
+        );
+
+        if (Codeforces.getParticipantChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getParticipantChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getContestChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getContestChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getGlobalChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getGlobalChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserShowMessageChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserShowMessageChannel(), function(json) {
+                showEventCatcherUserMessage(json);
+            });
+        }
+    }
+
+    Codeforces.setupContestTimes("/data/contests");
+    Codeforces.setupSpoilers();
+    Codeforces.setupTutorials("/data/problemTutorial");
+        });
+    </script>
+
+
+<div id="body">
+<div style="width: 950px; margin: 0 auto;" class="compact-problemset">
+    <div id="header" style="position: relative; margin: 0;">
+        <div style="float:left;">
+    <a href="https://codeforces.com/"><img height="65" style="height: 65px;" src="//codeforces.com/codeforces.org/s/62777/images/ny-codeforces-logo-with-telegram-555x130.png" alt="Codeforces" title="Codeforces"/></a>
+        </div>
+        <div class="lang">
+            <div style="text-align: right;">
+                <a href="?locale=en"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/gb.png" title="In English" alt="In English"/></a>
+                <a href="?locale=ru"><img src="//codeforces.com/codeforces.org/s/62777/images/flags/24/ru.png" title="По-русски" alt="По-русски"/></a>
+            </div>
+        </div>
+        <br style="clear: both;"/>
+    </div>
+
+    <br style="clear: both;"/>
+
+    <div style="text-align: center; font-size: 1.8rem; margin-bottom: 0.5em;"
+         class="caption">2025-2026 ICPC Latin American Regional Programming Contest</div>
+    <div style="border-top: 1px solid #ccc; height: 1em;"></div>
+
+    <div class="problem-frames">
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+    <style>
+        #facebox .content:has(.diff-popup) {
+            width: 90vw;
+            max-width: 120rem !important;
+        }
+
+        .testCaseMarker {
+            position: absolute;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .diff-popup {
+            width: 90vw;
+            max-width: 120rem !important;
+            display: none;
+            overflow: auto;
+        }
+
+        .input-output-copier {
+            font-size: 1.2rem;
+            float: right;
+            color: #888 !important;
+            cursor: pointer;
+            border: 1px solid rgb(185, 185, 185);
+            padding: 3px;
+            margin: 1px;
+            line-height: 1.1rem;
+            text-transform: none;
+        }
+
+        .input-output-copier:hover {
+            background-color: #def;
+        }
+
+        .test-explanation textarea {
+            width: 100%;
+            height: 1.5em;
+        }
+
+        .pending-submission-message {
+            color: darkorange !important;
+        }
+    </style>
+    <script>
+        const OPENING_SPACE = String.fromCharCode(1001);
+        const CLOSING_SPACE = String.fromCharCode(1002);
+
+        const nodeToText = function (node, pre) {
+            let result = [];
+
+            if (node.tagName === "SCRIPT" || node.tagName === "math"
+                || (node.classList && node.classList.contains("text-hidden"))
+                || (node.classList && node.classList.contains("input-output-copier")))
+                return [];
+
+            if (node.tagName === "NOBR") {
+                result.push(OPENING_SPACE);
+            }
+
+            if (node.nodeType === Node.TEXT_NODE) {
+                let s = node.textContent;
+                if (!pre) {
+                    s = s.replace(/\s+/g, " ");
+                }
+                if (s.length > 0) {
+                    result.push(s);
+                }
+            }
+
+            if (pre && node.tagName === "BR") {
+                result.push("\n");
+            }
+
+            node.childNodes.forEach(function (child) {
+                result.push(nodeToText(child, node.tagName === "PRE").join(""));
+            });
+
+            if (node.tagName === "DIV"
+                || node.tagName === "P"
+                || node.tagName === "PRE"
+                || node.tagName === "UL"
+                || node.tagName === "LI"
+            ) {
+                result.push("\n");
+            }
+
+            if (node.tagName === "NOBR") {
+                result.push(CLOSING_SPACE);
+            }
+
+            return result;
+        }
+
+        const isSpecial = function (c) {
+            return c === ',' || c === '.' || c === ';' || c === ')' || c === ' ';
+        }
+
+        const convertStatementToText = function(statmentNode) {
+            const text = nodeToText(statmentNode, false).join("").replace(/ +/g, " ").replace(/\n\n+/g, "\n\n");
+            let result = [];
+            for (let i = 0; i < text.length; i++) {
+                const c = text.charAt(i);
+                if (c === OPENING_SPACE) {
+                    if (!((i > 0 && text.charAt(i - 1) === '(') || (result.length > 0 && result[result.length - 1] === ' '))) {
+                        result.push('+');
+                    }
+                } else if (c === CLOSING_SPACE) {
+                    if (!(i + 1 < text.length && isSpecial(text.charAt(i + 1)))) {
+                        result.push('-');
+                    }
+                } else {
+                    result.push(c);
+                }
+            }
+            return result.join("").split("\n").map(value => value.trim()).join("\n");
+        };
+    </script>
+    <div class="diff-popup">
+    </div>
+
+<div class="problemindexholder" problemindex="A" data-uuid="ps_fcfd15ae7e321d968692f10a3e2e4a577a71fb61">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">A. Apple Pie</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Asdrubal likes writing sequences of integers and eating apple pie. Sometimes he does both things simultaneously. These days he is interested in sequences of a particular type. Given an integer $$$N \ge 2$$$, he wants to find a sequence such that each set of two different integers between $$$1$$$ and $$$N$$$ appears exactly once in adjacent positions of the sequence. Besides, no other integers can appear in the sequence.</p><p>For instance, for $$$N=2$$$, there is a single set of two different integers between $$$1$$$ and $$$N$$$, which is the set $$$\{1,2\}$$$. Thus, Asdrubal would be satisfied with the sequence $$$[1,2]$$$. The only other possibility is the sequence $$$[2,1]$$$.</p><p>For $$$N=3$$$, there are three sets of two different integers between $$$1$$$ and $$$N$$$: $$$\{1,2\}$$$, $$$\{1,3\}$$$ and $$$\{2,3\}$$$. In this case a valid sequence is $$$[2,1,3,2]$$$, since the set $$$\{1,2\}$$$ only appears in the first two positions, the set $$$\{1,3\}$$$ only appears in the middle, and the set $$$\{2,3\}$$$ only appears in the last two positions, with no other integers appearing in the sequence. On the other hand, the sequences $$$[2,1,3]$$$, $$$[2,1,3,2,1]$$$ and $$$[2,1,3,2,2]$$$ are invalid.</p><p>Asdrubal thinks he has just written one of his sequences for a certain $$$N$$$. He was about to check whether the sequence was actually valid, when some apple pie fell on the paper. The apple pie covered zero or more elements of the sequence, splitting the rest into two (possibly empty) parts, one on the left of the apple pie, and one on the right. Given the left and right portions of the sequence not covered by apple pie, you must determine whether the original full sequence could have been valid.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains an integer $$$N$$$ ($$$2 \le N \le 1000$$$).</p><p>The next line contains an integer $$$P$$$ ($$$0 \le P \le 5 \cdot 10^5$$$) indicating the number of integers on the left of the apple pie, followed by those $$$P$$$ integers $$$L_1, L_2, \ldots, L_P$$$ ($$$1 \leq L_i \leq N$$$ for $$$i = 1, 2, \ldots, P$$$).</p><p>The next line contains an integer $$$Q$$$ ($$$0 \le Q \le 5 \cdot 10^5$$$) representing the number of integers on the right of the apple pie, followed by those $$$Q$$$ integers $$$R_1, R_2, \ldots, R_Q$$$ ($$$1 \leq R_i \leq N$$$ for $$$i = 1, 2, \ldots, Q$$$).</p><p>Both the left and right portions of the sequence are described from left to right.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with the uppercase letter &quot;<span class="tex-font-style-tt">Y</span>&quot; if the original full sequence could have been valid, and the uppercase letter &quot;<span class="tex-font-style-tt">N</span>&quot; otherwise.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+2
+0
+0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+Y
+</pre></div><div class="input"><div class="title">Input</div><pre>
+3
+1 2
+0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+Y
+</pre></div><div class="input"><div class="title">Input</div><pre>
+3
+2 2 1
+2 3 2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+Y
+</pre></div><div class="input"><div class="title">Input</div><pre>
+3
+2 2 1
+1 3
+</pre></div><div class="output"><div class="title">Output</div><pre>
+N
+</pre></div><div class="input"><div class="title">Input</div><pre>
+3
+2 2 1
+2 2 1
+</pre></div><div class="output"><div class="title">Output</div><pre>
+N
+</pre></div><div class="input"><div class="title">Input</div><pre>
+3
+2 2 1
+2 2 2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+N
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>In this case $$$N=2$$$ and the apple pie covered the whole sequence ($$$P=Q=0$$$). Since there is at least a valid sequence for $$$N=2$$$ (for instance, $$$[1,2]$$$), the sequence written by Asdrubal could have been valid.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Here $$$N=3$$$ and the apple pie covered all but the first element of the sequence ($$$P=1$$$ and $$$Q=0$$$). Since there is at least a valid sequence for $$$N=3$$$ that starts with $$$L_1=2$$$ (such as $$$[2,1,3,2]$$$), it follows that the original full sequence could have been valid.</p><p><span class="tex-font-style-bf">Explanation for example 3</span></p><p>Again $$$N=3$$$, but now the apple pie covered zero or more elements in the middle of the sequence. Since there is at least a valid sequence for $$$N=3$$$ that starts with $$$[2,1,\ldots]$$$, then have zero or more elements in the middle, and finally ends with $$$[\ldots,3,2]$$$ (again $$$[2,1,3,2]$$$), we know that the sequence written by Asdrubal could have been valid.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+            window.changedTests = new Set();
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+        String.prototype.replaceAll = function (search, replace) {
+            return this.split(search).join(replace);
+        };
+
+        $(".sample-test .title").each(function () {
+            const preId = ("id" + Math.random()).replaceAll(".", "0");
+            const cpyId = ("id" + Math.random()).replaceAll(".", "0");
+
+            $(this).parent().find("pre").attr("id", preId);
+            const $copy = $("<div title='Copy' data-clipboard-target='#" + preId + "' id='" + cpyId + "' class='input-output-copier'>Copy</div>");
+            $(this).append($copy);
+
+            const clipboard = new Clipboard('#' + cpyId, {
+                text: function (trigger) {
+                    const pre = document.querySelector('#' + preId);
+                    if (isInteractionLog && pre.hasAttribute("data-content")) {
+                        return pre.getAttribute("data-content");
+                    }
+                    const lines = pre.querySelectorAll(".test-example-line");
+                    return Codeforces.filterClipboardText(pre.innerText, lines.length);
+                }
+            });
+
+            const isInput = $(this).parent().hasClass("input");
+            const isInteractionLog = $(this).parent().hasClass("interaction-log");
+
+            clipboard.on('success', function (e) {
+                if (isInput) {
+                    Codeforces.showMessage("The example input has been copied into the clipboard");
+                } else if (isInteractionLog) {
+                    Codeforces.showMessage("Copied to clipboard");
+                } else {
+                    Codeforces.showMessage("The example output has been copied into the clipboard");
+                }
+                e.clearSelection();
+            });
+        });
+
+        $(".test-form-item input").change(function () {
+            addPendingSubmissionMessage($($(this).closest("form")), "You changed the answer, do not forget to submit it if you want to save the changes");
+            const index = $(this).closest(".problemindexholder").attr("problemindex");
+            let test = "";
+            $(this).closest("form input").each(function () {
+                const test_ = $(this).attr("name");
+                if (test_ && test_.substring(0, 4) === "test") {
+                    test = test_;
+                }
+            });
+            if (index.length > 0 && test.length > 0) {
+                const indexTest = index + "::" + test;
+                window.changedTests.add(indexTest);
+            }
+        });
+
+        $(window).on('beforeunload', function () {
+            if (window.changedTests.size > 0) {
+                return 'Dialog text here';
+            }
+        });
+
+        autosize($('.test-explanation textarea'));
+
+        function showTestCaseMarker($input, tp, clazz, end) {
+            let top = 1E20;
+            let left = 1E20;
+            let problem = $input.closest(".problemindexholder");
+            $input.find("." + clazz).css("background-color", "#FFFDE7").each(function() {
+                top = Math.min(top, $(this).offset().top);
+                left = Math.min(left, $(this).offset().left);
+            });
+            let testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            if (testCaseMarker.length === 0) {
+                const html = "<div class=\"testCaseMarker testCaseMarker_" + tp + "_" + end + " notice\"></div>";
+                problem.append($(html));
+                testCaseMarker = problem.find(".testCaseMarker_" + tp + "_" + end);
+            }
+            if (testCaseMarker) {
+                testCaseMarker.show()
+                    .offset({top, left: left - 20})
+                    .text(end);
+            }
+        }
+
+        $(".test-example-line").hover(function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        showTestCaseMarker($(this).closest(".sample-test").find(".input"), "input", clazz, end);
+                        showTestCaseMarker($(this).closest(".sample-test").find(".output"), "output", clazz, end);
+                    }
+                }
+            });
+        }, function() {
+            $(this).attr("class").split(" ").forEach((clazz) => {
+                if (clazz.substr(0, "test-example-line-".length) === "test-example-line-") {
+                    let end = clazz.substr("test-example-line-".length);
+                    if (end !== "even" && end !== "odd" && end !== "0") {
+                        $("." + clazz).css("background-color", "");
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_input_" + end).hide();
+                        $(this).closest(".problemindexholder").find(".testCaseMarker_output_" + end).hide();
+                    }
+                }
+            });
+        });
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="B" data-uuid="ps_44f9c17dc5a89c6bc9aa0d46efb74f90aaf3791c">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">B. Balanced Balloons</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>A group of students is starting a competitive programming club, and they expect that $$$N$$$ people will join, one by one. When each person joins, they must bring between $$$1$$$ and $$$K$$$ balloons.</p><p>The founders want to make sure things stay fair and decided to impose the following fairness rule: after each person joins, it must be possible to evenly redistribute all balloons collected so far among the current members. In other words, after each step, the total number of balloons so far must be divisible by the current number of people.</p><p>Being competitive programmers, they realized that this makes for a nice counting problem, and decided to challenge you. How many sequences of $$$N$$$ balloon contributions (each contribution between $$$1$$$ and $$$K$$$) satisfy the fairness rule at every step?</p><p>Two sequences are considered different if they differ at any position.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The input consists of two integers $$$N$$$ ($$$1 \le N \le 10^9$$$) and $$$K$$$ ($$$1 \le K \le 2000$$$), indicating respectively the number of members and the maximum number of balloons each member can bring.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer indicating the number of balloon contribution sequences that satisfy the fairness rule. Because this number can be very large, output the remainder of dividing it by $$$998244353$$$.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+3 3
+</pre></div><div class="output"><div class="title">Output</div><pre>
+5
+</pre></div><div class="input"><div class="title">Input</div><pre>
+4 1
+</pre></div><div class="output"><div class="title">Output</div><pre>
+1
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>The (5) sequences of balloon contributions respecting the fairness rule are: [ [1,1,1], [1,3,2], [2,2,2], [3,1,2], [3,3,3]. ]</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Everyone must contribute with a single baloon so the only possible sequence is $$$[1,1,1,1]$$$.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="C" data-uuid="ps_0800a8e4bf1e4b6a16a6ccffebd34c24aaaaf9e9">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">C. Clean Streets</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>One more year of Virada Cultural in São Paulo. The city is full of people, and the streets are full of life. People from all over the city go to the streets to enjoy a night of cultural events and a lot of music.</p><p>Oswaldo, an employee at the city hall, was assigned the task of hiring cleaners to clean the $$$S$$$ streets of São Paulo, in no more than $$$K$$$ hours after this big event. He was given by his boss a list of $$$N$$$ cleaners he could hire, numbered from $$$1$$$ to $$$N$$$, along with information related to how fast they work and the payment they accept. According to the list, cleaner $$$i$$$ can clean any street in $$$H_i$$$ hours, and accepts as payment anything between $$$L_i$$$ and $$$U_i$$$ for cleaning each street.</p><p>Oswaldo must hire a subset $$$\mathcal{C}$$$ of the cleaners that are in the list. For each hired cleaner $$$i \in \mathcal{C}$$$ he must assign $$$s_i$$$ streets for them to clean and a payment $$$p_i$$$ per street, taking into account the following guidelines: </p><ul> <li> Each number of streets $$$s_i$$$ must be a positive integer and the sum $$$\sum_{i \in \mathcal{C}} s_i$$$ must be exactly $$$S$$$, because every street must be cleaned and no street can be cleaned by more than one cleaner. </li><li> Note that each hired cleaner $$$i$$$ will take $$$s_i \cdot H_i$$$ hours to clean their assigned streets. Since the cleaners can work in parallel, the cleaning job will take, in total, $$$\max_{i \in \mathcal{C}} (s_i \cdot H_i)$$$ hours to be completed. This total time must be at most $$$K$$$ hours. </li><li> The payment per street $$$p_i$$$ must be a rational number between $$$L_i$$$ and $$$U_i$$$ (that is, $$$L_i \le p_i \le U_i$$$). </li><li> To ensure a fair hiring process, the payment per hour of work $$$\frac{p_i}{H_i}$$$ must be the same for all hired cleaners. </li></ul> Notice that the above restrictions do not apply to the cleaners that are not hired.<p>Hired cleaner $$$i$$$ will receive $$$s_i \cdot p_i$$$ as payment, being the total payment $$$\sum_{i \in \mathcal{C}} s_i \cdot p_i$$$. Help Oswaldo determine the minimum total payment for cleaning the streets honoring the given guidelines, or tell him that those requirements cannot be satisfied.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains three integers $$$N$$$, $$$S$$$ and $$$K$$$ ($$$1 \le N, S \le 10^5$$$ and $$$1 \le K \le 10^9$$$), indicating respectively the number of available cleaners, the number of streets to be cleaned, and in how many hours the job must be completed. Each cleaner is identified by a distinct integer from $$$1$$$ to $$$N$$$.</p><p>The $$$i$$$-th of the next $$$N$$$ lines describes cleaner $$$i$$$ with three integers $$$H_i$$$ ($$$1 \le H_i \le 10^5$$$), $$$L_i$$$ and $$$U_i$$$ ($$$1 \le L_i \le U_i \le 100$$$), indicating that the cleaner can clean any street in $$$H_i$$$ hours, and accepts as payment any value in the range $$$[L_i, U_i]$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>If the given guidelines can be satisfied, output a single line with two positive integers $$$x$$$ and $$$y$$$, such that $$$\frac{x}{y}$$$ is an irreducible fraction indicating the minimum total payment for cleaning the streets according to those guidelines.</p><p>If the requirements cannot be fulfilled, output a line with the character &quot;<span class="tex-font-style-tt">*</span>&quot; (asterisk) instead.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+2 15 10
+1 4 10
+2 2 8
+</pre></div><div class="output"><div class="title">Output</div><pre>
+80 1
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 7 9
+3 4 10
+2 2 8
+</pre></div><div class="output"><div class="title">Output</div><pre>
+68 3
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 15 10
+1 4 10
+5 2 8
+</pre></div><div class="output"><div class="title">Output</div><pre>
+*
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="D" data-uuid="ps_38747f42a53500a54df1b8339458479cca770183">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">D. Displaying Decimals</div><div class="time-limit"><div class="property-title">time limit per test</div>5 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>After the BRICS group introduced the International Common Payment Currency (ICPC), all currencies (like real, peso, dollar, etc.) are now defined by their values in ICPCs.</p><p>To help people navigate this new world order, you decided to create a website to compute the conversion rates between currencies. The website handles $$$N$$$ currencies, numbered from $$$1$$$ to $$$N$$$. Each currency $$$i$$$ has an associated integer value $$$A_i$$$, indicating that one unit of currency $$$i$$$ is worth $$$A_i$$$ ICPCs.</p><p>The website works as follows: the user selects a source currency $$$i$$$, then they select a target currency $$$j$$$ (it might be that $$$j=i$$$), and the website displays the conversion rate between them, that is, the exact decimal representation of $$$\frac{A_i}{A_j}$$$.</p><p>To deal with repeating decimals, you decided to display only the first period (represented by a line above it, when it exists). Thus, the quotient $$$\frac{4}{4} = 1$$$ requires $$$1$$$ digit to be displayed, $$$\frac{4}{3} = 1.\overline{3}$$$ needs $$$2$$$ digits, $$$\frac{41}{4} = 10.25$$$ uses $$$4$$$ digits, and $$$\frac{3}{14} = 0.2\overline{142857}$$$ takes $$$8$$$ digits.</p><p>Your website has been running successfully for quite some time. As part of your performance analytics, you want to compute the expected display size of conversion rate pages.</p><p>Given the values $$$A_1, A_2, \ldots, A_N$$$, you must compute the expected number of digits needed to display the quotient $$$\frac{A_i}{A_j}$$$, when $$$i$$$ and $$$j$$$ are chosen uniformly at random between $$$1$$$ and $$$N$$$.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains an integer $$$N$$$ ($$$1 \le N \le 10^5$$$) indicating the number of currencies.</p><p>The second line contains $$$N$$$ integers $$$A_1, A_2, \ldots, A_N$$$ ($$$1 \le A_i \le 10^5$$$ for $$$i = 1, 2, \ldots, N$$$), where $$$A_i$$$ is the value of one unit of currency $$$i$$$ expressed in ICPCs.</p></div><div class="output-specification"><div class="section-title">Output</div><p>The expected number of digits needed to display the quotient $$$\frac{A_i}{A_j}$$$, when $$$i$$$ and $$$j$$$ are chosen uniformly at random between $$$1$$$ and $$$N$$$, can be expressed as an irreducible fraction $$$P/Q$$$, with $$$Q$$$ and $$$M = 998244353$$$ coprime. Let $$$Q^{-1}$$$ be the modular multiplicative inverse of $$$Q$$$ modulo $$$M$$$, that is, $$$Q \cdot Q^{-1} \equiv 1 \pmod{M}$$$. Output a single line with the integer $$$P \cdot Q^{-1} \bmod M$$$.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+3
+15 36 14
+</pre></div><div class="output"><div class="title">Output</div><pre>
+332748121
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>The table below shows the number of digits needed to display the quotients row$$$/$$$column, each of them with probability $$$\frac{1}{9}$$$.</p><center> <table class="tex-tabular"><tbody><tr><td class="tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-bottom"></td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-bottom"><span class="tex-font-style-bf">15</span></td><td class="tex-tabular-text-align-center tex-tabular-border-bottom"><span class="tex-font-style-bf">36</span></td><td class="tex-tabular-text-align-center tex-tabular-border-bottom"><span class="tex-font-style-bf">14</span></td></tr><tr><td class="tex-tabular-text-align-center tex-tabular-border-right tex-tabular-border-top"><span class="tex-font-style-bf">15</span></td><td class="tex-tabular-border-left tex-tabular-text-align-center tex-tabular-border-top">1</td><td class="tex-tabular-text-align-center tex-tabular-border-top">4</td><td class="tex-tabular-text-align-center tex-tabular-border-top">8</td></tr><tr><td class="tex-tabular-text-align-center tex-tabular-border-right"><span class="tex-font-style-bf">36</span></td><td class="tex-tabular-border-left tex-tabular-text-align-center">2</td><td class="tex-tabular-text-align-center">1</td><td class="tex-tabular-text-align-center">7</td></tr><tr><td class="tex-tabular-text-align-center tex-tabular-border-right"><span class="tex-font-style-bf">14</span></td><td class="tex-tabular-border-left tex-tabular-text-align-center">3</td><td class="tex-tabular-text-align-center">3</td><td class="tex-tabular-text-align-center">1</td></tr></tbody></table> </center><p>For example, $$$\frac{14}{36} = 0.3\overline{8}$$$ requires $$$3$$$ digits. The expected number of digits is $$$\frac{30}{9} = \frac{10}{3}$$$, that is, $$$P=10$$$ and $$$Q=3$$$. Since $$$Q^{-1}=332748118$$$, the final answer to be printed is $$$P \cdot Q^{-1} \bmod M= 10 \cdot 332748118 \bmod 998244353 = 332748121$$$.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="E" data-uuid="ps_b704480653b277f0cc5246b7ad7bae3393c13eae">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">E. Emergency Rations</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>A village stores emergency ration boxes. Each box contains a certain number of rations, and the village leader keeps track of how many rations are in each box. Initially, there are no boxes in the supply. Sometimes a new box is added to the supply, or an existing box is removed.</p><p>In an emergency, the villagers must choose exactly one of the following actions each day that the emergency lasts: </p><ol> <li> pick one non-empty box and use up all rations in that box, or </li><li> use one ration from every non-empty box. </li></ol><p>The leader is worried about the possibility of rapid consumption. Therefore, after each change to the supply, the leader wants to know how many days it would take before all boxes become empty, assuming that an emergency occurs and the villagers choose actions that empty all boxes in the fewest possible days.</p><p>Note that the rations are not actually used; the leader only wants to know the minimum number of days needed to empty all boxes. As running these simulations is not something the leader can do alone, you have been asked to help.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains an integer $$$Q$$$ ($$$1 \le Q \le 3\cdot10^5$$$) indicating the number of changes to the supply.</p><p>The next line contains $$$Q$$$ signed integers $$$X_1, X_2, \ldots, X_Q$$$ ($$$1 \le |X_i| \le 10^9$$$ for $$$i = 1, 2, \ldots, Q$$$) indicating, in chronological order, the addition and removal of boxes in the supply. A positive value $$$X_i = +c$$$ means that a box containing $$$c$$$ rations is added, while a negative value $$$X_i = -c$$$ means that a box containing exactly $$$c$$$ rations is removed.</p><p>It is guaranteed that every removal is valid, that is, whenever a removal $$$X_i = -c$$$ occurs, there is at least one box in the supply that contains exactly $$$c$$$ rations.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with $$$Q$$$ integers, such that the $$$i$$$-th integer indicates the minimum number of days needed to use up all rations right after the $$$i$$$-th change in the supply.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+8
++1 +2 +2 +7 -2 +10 -1 -2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+1 2 2 3 3 4 3 2
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2
++42 -42
+</pre></div><div class="output"><div class="title">Output</div><pre>
+1 0
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="F" data-uuid="ps_7f54c0483e051881667fd905517a2a6278d8da60">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">F. Fuzzy Factorization</div><div class="time-limit"><div class="property-title">time limit per test</div>0.5 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Finding the prime factorization of big numbers is a challenging task. It is so difficult that the security of almost our entire digital world, from online banking to private messages, is built upon how hard it is. In this problem, you are asked to perform such a factorization, but some relative error is allowed in your answer.</p><p>More formally, you are given an integer $$$X$$$, and you have to provide the prime factorization of any number $$$Y = p_1^{e_1} \cdot p_2^{e_2} \cdots p_k^{e_k}$$$ such that </p><ul>  <li> the relative error of the factorization does not exceed $$$10^{-9}$$$ (that is, $$$\frac{|X-Y|}{X} \leq 10^{-9}$$$), and  </li><li> each prime factor $$$p_i$$$ of $$$Y$$$ does not exceed $$$10^{18}$$$ (that is, $$$p_i \leq 10^{18}$$$ for $$$i = 1, 2, \ldots, k$$$). </li></ul></div><div class="input-specification"><div class="section-title">Input</div><p>The input consists of an integer $$$X$$$ ($$$2 \leq X \leq 10^{1000}$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>The first line must contain a positive integer $$$k$$$ indicating the number of different prime factors in the prime factorization of $$$Y = p_1^{e_1} \cdot p_2^{e_2} \cdots p_k^{e_k}$$$.</p><p>The $$$i$$$-th of the next $$$k$$$ lines must contain the two positive integers $$$p_i$$$ and $$$e_i$$$, representing that $$$p_i$$$ is a prime factor of $$$Y$$$ with multiplicity $$$e_i$$$.</p><p>It can be proven that a valid answer exists under the given constraints. If there are multiple solutions, output any of them.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+520
+</pre></div><div class="output"><div class="title">Output</div><pre>
+3
+2 3
+5 1
+13 1
+</pre></div><div class="input"><div class="title">Input</div><pre>
+1073741825
+</pre></div><div class="output"><div class="title">Output</div><pre>
+5
+5 2
+13 1
+41 1
+61 1
+1321 1
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>$$$X=1073741825$$$, $$$Y=2^{30}=1073741824$$$, and the relative error is $$$\frac{|X-Y|}{X} = \frac{1}{1073741825} \le 10^{-9}$$$.</p><p>Note that there are other valid solutions for this test case.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="G" data-uuid="ps_99e442c32e2ac2416273afc00a068fdfc58cdc5d">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">G. Gridoland Power Gauge</div><div class="time-limit"><div class="property-title">time limit per test</div>6 s</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Gridoland is a city consisting of a grid of $$$N \times M$$$ blocks, designed for robust energy distribution. The city's power supply is a dam that can effectively generate an arbitrarily large current, and it is connected to the top-left block, at coordinates $$$(1, 1)$$$. The mayor is planning to host a big, energy-hungry celebration at the city hall, which is located at coordinates $$$(N, M)$$$, and she has hired you to help the planning committee.</p><p>Each block in Gridoland has its own energy transformer. Each transformer has an initial capacity to pass current, but this capacity changes linearly over time at a possibly different rate for each transformer. To help your job, technicians have determined each transformer's initial capacity $$$C_{ij}$$$ and its rate of change $$$R_{ij}$$$ (which can be positive, negative, or zero). Therefore, you know that the capacity of the transformer on block $$$(i, j)$$$ at minute $$$t$$$ will be $$$C_{ij} + t \cdot R_{ij}$$$.</p><p>Current flows within the city thanks to a number of power cables. All power cables in Gridoland are made of a superconductor material that can pass arbitrarily high current in either direction. The mayor herself handed you the city's connectivity map, containing all pairs of (vertically or horizontally) adjacent blocks that are connected by a power cable.</p><p>During the celebration there will be no energy consumption in any block except for the city hall, so all the current entering the energy grid will be used for the celebration. The celebration must happen at most $$$K$$$ minutes in the future, because the mayor's term will end at that time. You must answer the following question to the planning committee: what will be the grid's peak capacity to supply the celebration at an integer number of minutes $$$t$$$ in the range $$$[0, K]$$$?</p><p>At each moment, the grid's capacity from the city hall's point of view is equal to the maximum amount of current that can flow from the power supply to the city hall. The current entering each transformer is limited by that transformer's capacity, and by the constraint that all of the current that enters a block has to leave (except for the city hall, which during the celebration will consume all energy it receives).</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains four integers $$$N$$$, $$$M$$$, $$$P$$$ and $$$K$$$ ($$$2 \leq N, M \leq 300$$$, $$$P \ge 0$$$ and $$$0 \leq K \leq 10^{12}$$$). The values $$$N$$$ and $$$M$$$ indicate the city dimensions, $$$P$$$ represents the number of power cables in the city's connectivity map, and $$$K$$$ is the number of minutes left in the mayor's term.</p><p>Each of the next $$$N$$$ lines contains $$$M$$$ integers. In the $$$i$$$-th line, the $$$j$$$-th integer is $$$C_{ij}$$$, the initial capacity of the transformer on block $$$(i, j)$$$ ($$$0 \leq C_{ij} \leq 10^{12}$$$ for $$$i = 1, 2, \ldots, N$$$ and $$$j = 1, 2, \ldots, M$$$).</p><p>Each of the next $$$N$$$ lines contains $$$M$$$ integers. In the $$$i$$$-th line, the $$$j$$$-th integer is $$$R_{ij}$$$, the rate of change of the transformer on block $$$(i, j)$$$ ($$$-10^{6} \leq R_{ij} \leq 10^{6}$$$ for $$$i = 1, 2, \ldots, N$$$ and $$$j = 1, 2, \ldots, M$$$).</p><p>Each of the next $$$P$$$ lines describes a bidirectional power cable with four integers $$$X_1$$$, $$$Y_1$$$, $$$X_2$$$ and $$$Y_2$$$ ($$$1 \leq X_1, X_2 \leq N$$$ and $$$1 \leq Y_1, Y_2 \leq M$$$), indicating that the cable connects block $$$(X_1, Y_1)$$$ with block $$$(X_2, Y_2)$$$.</p><p>It is guaranteed that all transformers have a non-negative capacity at every moment in the range $$$[0, K]$$$, that is, $$$C_{ij} + t \cdot R_{ij} \geq 0$$$ for every block $$$(i, j)$$$ and every $$$t \in [0, K]$$$.</p><p>It is guaranteed that each cable connects a different pair of blocks, and that any two blocks connected by a cable share a side.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer indicating the grid's peak capacity to supply the celebration at an integer number of minutes $$$t$$$ in the range $$$[0, K]$$$.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+2 2 3 10
+5 4
+5 6
+0 0
+0 0
+2 1 1 1
+1 1 1 2
+1 2 2 2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+4
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 3 6 12
+25 1 18
+10 2 50
+0 2 -1
+1 0 -2
+1 1 1 2
+1 2 1 3
+1 3 2 3
+1 1 2 1
+2 1 2 2
+2 2 2 3
+</pre></div><div class="output"><div class="title">Output</div><pre>
+14
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 2 1 1000000000000
+5 4
+5 6
+0 0
+0 0
+2 1 1 1
+</pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>In this case the city is a $$$2 \times 2$$$ grid, $$$K=10$$$, and all blocks have a transformer with stable capacity because $$$R_{ij} = 0$$$. The block $$$(1,1)$$$ connected to the power supply has a transformer with capacity $$$C_{1,1}=5$$$. It is connected to the transformer on block $$$(1, 2)$$$ which has capacity $$$C_{1,2}=4$$$. This transformer is connected to the city hall's transformer on block $$$(2, 2)$$$, which has capacity $$$C_{2,2}=6$$$. At any time between $$$t = 0$$$ and $$$t = K$$$ the energy grid can supply the city hall with a maximum current of $$$4$$$.</p><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Here the city is a $$$2 \times 3$$$ grid, with $$$K=12$$$. There are two paths for energy to flow from block $$$(1, 1)$$$ to the city hall at $$$(2, 3)$$$. One of them uses the cables in the top row $$$(1, 1) \rightarrow (1, 2) \rightarrow (1, 3) \rightarrow (2, 3)$$$, and the other one uses the cables in the bottom row $$$(1, 1) \rightarrow (2, 1) \rightarrow (2, 2) \rightarrow (2, 3)$$$. The optimal time for the celebration is at $$$t = 6$$$, when a current of $$$12$$$ can pass through the upper path, and an additional current of $$$2$$$ can pass through the lower path.</p></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="H" data-uuid="ps_889bc6cec8a147a6de42813f5d5163608673bb58">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">H. Harder Horizons</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Lola keeps a long to-do list of tasks she needs to finish. Each task has a difficulty number (the bigger the number, the harder the task), and the tasks must be completed in the order they appear.</p><p>The list keeps growing because items are rarely removed. Tired of that, Lola decided to take action: she wants to split her list into several consecutive groups of tasks, where each group represents the work she will do in one day.</p><p>To stay motivated, Lola wants to feel that each day is a step forward. So, starting from the second day, the hardest task of that day must be strictly harder than the hardest task from the previous day.</p><p>Lola also does not want to do too much in one day, so she wants to spread the work over as many days as possible.</p><p>What is the maximum number of days she can split the tasks into under these rules?</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains an integer $$$N$$$ ($$$1 \le N \le 10^5$$$) indicating the number of tasks.</p><p>The second line contains $$$N$$$ integers $$$D_1, D_2, \ldots, D_N$$$ ($$$1 \le D_i \le 10^5$$$ for $$$i = 1, 2, \ldots, N$$$), representing the difficulties of the tasks in the order they appear in the list.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer indicating the maximum number of days Lola can split the tasks into, such that the hardest task in each day is strictly harder than the hardest task in the previous day.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+5
+1 2 1 3 4
+</pre></div><div class="output"><div class="title">Output</div><pre>
+4
+</pre></div><div class="input"><div class="title">Input</div><pre>
+6
+2 1 4 2 3 5
+</pre></div><div class="output"><div class="title">Output</div><pre>
+3
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>One optimal way to split the tasks in $$$4$$$ days is: </p><center> <span class="tex-font-style-underline"><span class="tex-font-style-tt">1</span></span> | <span class="tex-font-style-underline"><span class="tex-font-style-tt">2</span></span><span class="tex-font-style-tt"> 1</span> | <span class="tex-font-style-underline"><span class="tex-font-style-tt">3</span></span> | <span class="tex-font-style-underline"><span class="tex-font-style-tt">4</span></span> </center> with strictly increasing difficulties of the hardest tasks $$$1  \lt  2  \lt  3  \lt  4$$$.<p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Here an optimal way to split the list in $$$3$$$ days is: </p><center> <span class="tex-font-style-underline"><span class="tex-font-style-tt">2</span></span><span class="tex-font-style-tt"> 1</span> | <span class="tex-font-style-underline"><span class="tex-font-style-tt">4</span></span><span class="tex-font-style-tt"> 2</span> | <span class="tex-font-style-tt">3 </span><span class="tex-font-style-underline"><span class="tex-font-style-tt">5</span></span> </center> with $$$2  \lt  4  \lt  5$$$.</div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="I" data-uuid="ps_b061031bf7f8a36070267da111a38e35038b5e6a">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">I. Infiltration Route</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Tomás is a secret agent attempting to infiltrate the super-secure headquarters of the International Competitive Programming Consortium (ICPC). The building has $$$2N$$$ floors, numbered from $$$1$$$ to $$$2N$$$. Starting at floor $$$1$$$, he must reach floor $$$2N$$$ to steal classified algorithms, and then make a dramatic parachute escape from the roof.</p><p>He has obtained $$$M$$$ stolen elevator access codes. Each access code connects two specific floors $$$S$$$ and $$$T$$$ ($$$S  \lt  T$$$) and can be used to force the elevator to move upward from floor $$$S$$$ to floor $$$T$$$.</p><p>The building has an advanced security system composed of $$$N$$$ sensors. Sensor $$$i$$$ monitors floors $$$i$$$ and $$$i+N$$$ (for $$$1 \le i \le N$$$). When Tomás uses an elevator code to leave a floor, the monitoring sensor detects the intrusion and permanently seals both floors it monitors. Sealed floors cannot be entered, and codes cannot be used from sealed floors. Thus, he can enter at most one floor from each monitored pair.</p><p>Tomás needs your help to guarantee the success of the mission. Your task is to determine an <span class="tex-font-style-underline">infiltration route</span>, which is a sequence of floors $$$f_1, f_2, \ldots, f_k$$$, such that </p><ul> <li> $$$f_1 = 1$$$, </li><li> $$$f_k = 2N$$$, </li><li> there is an access code that allows moving from floor $$$f_{i}$$$ to floor $$$f_{i+1}$$$ for $$$1 \le i \le k-1$$$, and </li><li> no two floors $$$f_i$$$ and $$$f_j$$$ in the sequence (with $$$i \ne j$$$) are monitored by the same sensor. </li></ul><p>If such an infiltration route exists, output it. Otherwise, indicate that the mission is impossible.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains two integers $$$N$$$ ($$$1 \le N \le 500$$$) and $$$M$$$ ($$$1 \le M \le 1000$$$), indicating respectively that the building has $$$2N$$$ floors and that Tomás has $$$M$$$ access codes. Floors are identified by distinct integers from $$$1$$$ to $$$2N$$$.</p><p>Each of the next $$$M$$$ lines describes an access code with two integers $$$S$$$ and $$$T$$$ ($$$1 \leq S  \lt  T \leq 2N$$$), representing that the access code allows movement from floor $$$S$$$ to floor $$$T$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>If an infiltration route exists, output two lines. The first line must contain an integer $$$k$$$ indicating the number of floors in the route. The second line must contain $$$k$$$ integers $$$f_1, f_2, \ldots, f_k$$$ representing the floors included in the route. If there are multiple solutions, output any of them.</p><p>If the mission is impossible, output a line with the character &quot;<span class="tex-font-style-tt">*</span>&quot; (asterisk) instead.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+1 1
+1 2
+</pre></div><div class="output"><div class="title">Output</div><pre>
+*
+</pre></div><div class="input"><div class="title">Input</div><pre>
+4 9
+1 2
+2 3
+3 6
+6 7
+7 8
+1 3
+3 7
+2 6
+6 8
+</pre></div><div class="output"><div class="title">Output</div><pre>
+4
+1 3 6 8
+</pre></div><div class="input"><div class="title">Input</div><pre>
+4 8
+1 2
+1 3
+2 3
+2 6
+3 7
+6 7
+6 8
+7 8
+</pre></div><div class="output"><div class="title">Output</div><pre>
+*
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="J" data-uuid="ps_11e46f3de127cf83339e46756fc3fde40ee42acb">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">J. Judgmental Crowd</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>After a glorious night of stand-up comedy, a comedian wants to measure their success. Not with surveys, not with likes, but with real crowd noises! Luckily, the mic captured all the reactions during the routine. The audio has been converted into a single string $$$S$$$ full of mashed-up sounds, such as applause, laughs, boos, etc.</p><p>The comedian uses a powerful tool for evaluating their show: the Instant Comedian Performance Calculator (ICPC). The ICPC is able to analyze $$$S$$$ and calculate the emotional score of the performance, which reflects how well the comedian did on stage.</p><p>The score is based on the occurrence of three specific substrings within the string $$$S$$$: </p><ul> <li> each occurrence of &quot;<span class="tex-font-style-tt">ha</span>&quot; increases the score by $$$1$$$, </li><li> each occurrence of &quot;<span class="tex-font-style-tt">boooo</span>&quot; <span class="tex-font-style-underline">decreases</span> the score by $$$1$$$, and </li><li> each occurrence of &quot;<span class="tex-font-style-tt">bravo</span>&quot; increases the score by $$$3$$$. </li></ul> Any other substrings in $$$S$$$ (such as &quot;<span class="tex-font-style-tt">ahhh</span>&quot;, &quot;<span class="tex-font-style-tt">woohoo</span>&quot; or random gibberish) are ignored and do not affect the score. Your mission is to simulate the ICPC by calculating the emotional score of the performance.</div><div class="input-specification"><div class="section-title">Input</div><p>The input consists of a string $$$S$$$ ($$$1 \le |S| \le 1000$$$) made of lowercase letters, representing the sequence of crowd sounds picked up by the mic.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer indicating the emotional score of the performance.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+boooohaboooo
+</pre></div><div class="output"><div class="title">Output</div><pre>
+-1
+</pre></div><div class="input"><div class="title">Input</div><pre>
+brhavo
+</pre></div><div class="output"><div class="title">Output</div><pre>
+1
+</pre></div><div class="input"><div class="title">Input</div><pre>
+booo
+</pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div><div class="input"><div class="title">Input</div><pre>
+bravoooooobraboooooo
+</pre></div><div class="output"><div class="title">Output</div><pre>
+2
+</pre></div><div class="input"><div class="title">Input</div><pre>
+buuuuuuthisshowisawfulweshallgonow
+</pre></div><div class="output"><div class="title">Output</div><pre>
+1
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 2em;"
+        >
+
+
+<div class="problemindexholder" problemindex="K" data-uuid="ps_cb2bff20ed343009a4a5595e9bb9a90aeb13f047">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">K. Kings Conquest</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>There are $$$N$$$ chess kings placed in an infinite grid. Each of them occupies a different cell. The conquered area of the grid is defined as the number of cells in the smallest rectangular subgrid that contains all the cells occupied by the kings. The picture below shows two scenarios; on the left, the conquered area is $$$12$$$; on the right, it is $$$16$$$.</p><center> <img class="tex-graphics" src="https://espresso.codeforces.com/ee0fd349ce1f337388f053ffc73cb1fb2a8a39e7.png" style="max-width: 100.0%;max-height: 100.0%;" width="151px" /> <img class="tex-graphics" src="https://espresso.codeforces.com/e72836e0f61ff002e70b8e2bf9b60ac5fdb1b0c7.png" style="max-width: 100.0%;max-height: 100.0%;" width="151px" /> </center><p>You are allowed to perform a sequence of $$$K$$$ moves. In each move, you select any king and move it to any of its eight adjacent cells, as a regular king moves in chess. No two kings may occupy the same cell at the same time.</p><p>What is the largest conquered area that can be achieved after performing $$$K$$$ moves?</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains two integers $$$N$$$ and $$$K$$$ ($$$1 \leq N, K \leq 10^5$$$).</p><p>Each of the next $$$N$$$ lines contains two integers $$$R$$$ and $$$C$$$ ($$$-10^6 \leq R, C \leq 10^6$$$), indicating that a king occupies the cell at row $$$R$$$ and column $$$C$$$. It is guaranteed that all kings occupy different cells.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer representing the largest conquered area that can be achieved after performing $$$K$$$ moves.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+4 1
+1 -1
+-2 -1
+0 -2
+0 0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+16
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 3
+1 1
+-1 0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+30
+</pre></div><div class="input"><div class="title">Input</div><pre>
+2 99999
+0 0
+1 1
+</pre></div><div class="output"><div class="title">Output</div><pre>
+10000200001
+</pre></div></div></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+        <div
+                    style="margin-bottom: 1em;"
+        >
+
+
+<div class="problemindexholder" problemindex="L" data-uuid="ps_caa65d2583b571805428fa21b2850a2c56feba4d">
+    <div style="display: none; margin:1em 0;text-align: center; position: relative;" class="alert alert-info diff-notifier">
+        <div>The problem statement has recently been changed. <a class="view-changes" href="#">View the changes.</a></div>
+        <span class="diff-notifier-close" style="position: absolute; top: 0.2em; right: 0.3em; cursor: pointer; font-size: 1.4em;">&times;</span>
+    </div>
+        <div class="ttypography"><div class="problem-statement"><div class="header"><div class="title">L. Lonely Creatures</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>1024 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>There are $$$N$$$ creatures, numbered from $$$1$$$ to $$$N$$$, that live in an infinite city represented by the 2D plane. Creature $$$i$$$ lives on the straight line $$$y = M_i \cdot x + C_i$$$; it may move anywhere along that line. No two creatures share the same line, but a meeting occurs if their lines intersect. In that case, the intersection point is called a <span class="tex-font-style-underline">meeting point</span> of the two creatures.</p><p>The city has just built a new playground. The playground's boundary is the (axis-aligned) parabola $$$y = A \cdot x^2 + B$$$, where $$$A  \gt  0$$$. The playground is the open region $$$y  \gt  A \cdot x^2 + B$$$, so points exactly on the boundary are not inside the playground.</p><p>Now the city officials want to know whether the new playground is reducing loneliness, and that's where your help is needed. Your task is to count how many distinct pairs of creatures have a meeting point that lies strictly inside the playground. Each pair is counted once; the order of the creatures in a pair does not matter.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains three integers $$$N$$$ ($$$2 \le N \le 10^5$$$), $$$A$$$ ($$$1 \le A \le 10^4$$$) and $$$B$$$ ($$$-10^4 \le B \le 10^4$$$), indicating that there are $$$N$$$ creatures and that the playground is the open region of the 2D plane $$$y  \gt  A \cdot x^2 + B$$$. Each creature is identified by a distinct integer from $$$1$$$ to $$$N$$$.</p><p>The $$$i$$$-th of the next $$$N$$$ lines contains two integers $$$M_i$$$ and $$$C_i$$$ ($$$-10^4 \le M_i, C_i \le 10^4$$$), representing that creature $$$i$$$ lives on the straight line $$$y = M_i \cdot x + C_i$$$. It is guaranteed that no two lines are identical.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single line with an integer indicating the number of distinct pairs of creatures whose meeting point lies strictly inside the playground.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input</div><pre>
+3 1 0
+-1 -1
+2 4
+2 0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+0
+</pre></div><div class="input"><div class="title">Input</div><pre>
+4 1 -2
+-1 0
+0 1
+1 0
+2 1
+</pre></div><div class="output"><div class="title">Output</div><pre>
+5
+</pre></div><div class="input"><div class="title">Input</div><pre>
+4 1 0
+7 -3
+5 -2
+3 -1
+1 0
+</pre></div><div class="output"><div class="title">Output</div><pre>
+6
+</pre></div></div></div><div class="note"><div class="section-title">Note</div><p><span class="tex-font-style-bf">Explanation for example 1</span></p><p>Creature $$$1$$$ meets creatures $$$2$$$ and $$$3$$$, but in both cases the meeting point lies outside the playground. There are no other meeting points, so the answer is $$$0$$$.</p><center>  <img class="tex-graphics" src="https://espresso.codeforces.com/cf66c4c0017dd9e4f68be5924ae7ff46d5ba584f.png" style="max-width: 100.0%;max-height: 100.0%;" width="227px" /> </center><p><span class="tex-font-style-bf">Explanation for example 2</span></p><p>Each pair of creatures have a meeting point. However, the meeting point of creatures $$$3$$$ and $$$4$$$ lies on the playground boundary ($$$y = A \cdot x^2 + B$$$), so that pair is excluded from the count.</p><center>  <img class="tex-graphics" src="https://espresso.codeforces.com/884580059d80ccefb6750ec4d35b7cec92da1f20.png" style="max-width: 100.0%;max-height: 100.0%;" width="227px" /> </center></div></div><p>  </p></div>
+</div>
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+        const inputFileDiv = $("div.input-file");
+        const inputFile = inputFileDiv.text();
+        const outputFileDiv = $("div.output-file");
+        const outputFile = outputFileDiv.text();
+
+
+        if (!endsWith(inputFile, "standard input")
+            && !endsWith(inputFile, "standard input")) {
+            inputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        if (!endsWith(outputFile, "standard output")
+            && !endsWith(outputFile, "standard output")) {
+            outputFileDiv.attr("style", "font-weight: bold");
+        }
+
+        const titleDiv = $("div.header div.title");
+
+
+
+
+    });
+</script>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div><a href="https://codeforces.com/">Codeforces</a> (c) Copyright 2010-2026 Mike Mirzayanov</div>
+        <div>The only programming contests Web 2.0 platform</div>
+
+    </div>
+
+</div>
+</div>
+    <script type="application/javascript">
+        if ('serviceWorker' in navigator && 'fetch' in window && 'caches' in window) {
+            navigator.serviceWorker.register('/service-worker-62777.js')
+                .then(function (registration) {
+                    console.log('Service worker registered: ', registration);
+                })
+                .catch(function (error) {
+                    console.log('Registration failed: ', error);
+                });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71ce0b6e8fcf6aa',t:'MTc5ODU5MDAxNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71ce0b6e8fcf6aa',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
